@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "title": "地震による熊本県内の被害状況 - 熊本地震4カ月、関連死認定6人 相次ぐ申請、今後増加も - 写真・画像(1/1)",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nZS1YU0xFUDlhWkFfRHZxM3NRLUl5TjM4ZXptSlcyOS1rMGhNSlVqeW42aUE5VmZrUGFMTEVqV3dtNmREM0RsWFJxa2RJbmVlOXdXY0VvUQ?oc=5",
+      "pubDate": "2026-11-28T21:49:34.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "地震による熊本県内の被害状況 - 熊本地震4カ月、関連死認定6人 相次ぐ申請、今後増加も - 写真・画像(1/1)  西日本新聞me",
+      "category": "disaster"
+    },
+    {
       "title": "熊本地震4カ月、支援の空白防ぐ「被災者カルテ」 熊本市が導入、一元デジタル管理で迅速対応",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQMlFMaC1IS2p4UEtmQWpUYy1QWThhZTM0R1dnajZ1NVplNHN5eXZwcktFcU5wbURpSXVnUTZvOW5hekJDenYtNFpPMW5pNUE2YWNOWnl3?oc=5",
       "pubDate": "2026-11-28T21:00:00.000Z",
@@ -19,13 +28,13 @@
       "category": "disaster"
     },
     {
-      "title": "2026年熊本地震・連載「命つなぐ水」①＞「子どもにごめんね…」 風呂入れず庭先テントで行水 めどたたぬ井戸復旧",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CWDVua25BdnFVLU91V1VtVnlnZU8xTVZDRzZBdm85N0dZLTM3dmV3THNRUmVDVWZnWlBnYUllTm9NN2RDRnV1MGg2VnQtbFU?oc=5",
+      "title": "2026年熊本地震＞被災地にカメラ向け続け撮影2千枚…八代白百合高写真部、レンズ越しに込めた思い",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91eUpweUNhYWJzT09jSUNnem5kTWJPd3FSUlNid0J6d01pOFRLSXljbGpqcXdKcnpMcHJwMVZHUlNPcUdtbnI1ei1EcFAweVk?oc=5",
       "pubDate": "2026-11-28T20:00:00.000Z",
       "sourceName": "熊本日日新聞",
       "type": "local",
-      "description": "2026年熊本地震・連載「命つなぐ水」①＞「子どもにごめんね…」 風呂入れず庭先テントで行水 めどたたぬ井戸復旧  熊本日日新聞社",
-      "category": "infra"
+      "description": "2026年熊本地震＞被災地にカメラ向け続け撮影2千枚…八代白百合高写真部、レンズ越しに込めた思い  熊本日日新聞社",
+      "category": "disaster"
     },
     {
       "title": "（２０２６年熊本地震）外国人被災者、支援どうつなぐ 相談会、給水所分からず 車なく買い物苦労",
@@ -37,13 +46,13 @@
       "category": "life"
     },
     {
-      "title": "2026年熊本地震＞被災地にカメラ向け続け撮影2千枚…八代白百合高写真部、レンズ越しに込めた思い",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91eUpweUNhYWJzT09jSUNnem5kTWJPd3FSUlNid0J6d01pOFRLSXljbGpqcXdKcnpMcHJwMVZHUlNPcUdtbnI1ei1EcFAweVk?oc=5",
+      "title": "2026年熊本地震・連載「命つなぐ水」①＞「子どもにごめんね…」 風呂入れず庭先テントで行水 めどたたぬ井戸復旧",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CWDVua25BdnFVLU91V1VtVnlnZU8xTVZDRzZBdm85N0dZLTM3dmV3THNRUmVDVWZnWlBnYUllTm9NN2RDRnV1MGg2VnQtbFU?oc=5",
       "pubDate": "2026-11-28T20:00:00.000Z",
       "sourceName": "熊本日日新聞",
       "type": "local",
-      "description": "2026年熊本地震＞被災地にカメラ向け続け撮影2千枚…八代白百合高写真部、レンズ越しに込めた思い  熊本日日新聞社",
-      "category": "disaster"
+      "description": "2026年熊本地震・連載「命つなぐ水」①＞「子どもにごめんね…」 風呂入れず庭先テントで行水 めどたたぬ井戸復旧  熊本日日新聞社",
+      "category": "infra"
     },
     {
       "title": "農地そば、仮の住まい 熊本地震４カ月",
@@ -163,12 +172,21 @@
       "category": "life"
     },
     {
-      "title": "【速報】球磨村で震度2",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TQl9DVjVLLTlweVlDRFRkSEtSOEQtRFJnVDE4OU8zOVNIN0dRaWU5QnRuaHBfQ082YzA0Um5Md3VORDZMSjBpa3kzUlpmZTg?oc=5",
-      "pubDate": "2026-11-28T09:43:44.000Z",
-      "sourceName": "熊本日日新聞",
+      "title": "【地震】熊本県内で震度2 熊本県天草・芦北地方を震源とする最大震度2の地震が発生 津波の心配なし",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uWm1McUR4dzZrcUZmTUFPMkEzME1UQ3pHZ1UteUxjY3J0a19ZckRsd0swNEoyYWpXaThrNGVhMldLTDFaYzFIV3FhSnhLbUpfZDN3R1lSMnllNzBIcWozTWFUUnBQTnhwaF91MXN3YXFZLWR4eERyQmJUX2RXbVk?oc=5",
+      "pubDate": "2026-11-28T09:43:00.000Z",
+      "sourceName": "地元メディア",
       "type": "local",
-      "description": "【速報】球磨村で震度2  熊本日日新聞社",
+      "description": "【地震】熊本県内で震度2 熊本県天草・芦北地方を震源とする最大震度2の地震が発生 津波の心配なし  Yahoo!ニュース",
+      "category": "disaster"
+    },
+    {
+      "title": "【速報】球磨村で震度2",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTExGaEhjUzk1NG5oX080NE9LWXNlU1JwamloQkdqSWs4U3hreTg2X29KQWRUSUc2SlJsN0dJWVdvbXBTSVpsWThFTFY5Rk5jRmxBTHEtZWNsQ196OTlyMXVabVhhd3FVUkFKbG56bmFmVjZkcUJzS2NvdWoxVVZPZXNn0gGHAUFVX3lxTE5SdjRfN1FoY0pFT3Z6a1F0X3JaMlk4QmFGZERqWENMaWtQZEhPV0p2WGtFTjhTTl90dXFFV2ZzLTNScGVXT1VEeVdKbFoySGlqaVZJQ1RsZlJ5S2hTT0JmQU1UWDN1aF9SRWRKWXZZMWoyekQtUDNncFRnWDhWNWxjQlBzS3ZJNA?oc=5",
+      "pubDate": "2026-11-28T09:43:00.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "【速報】球磨村で震度2  ｄメニューニュース",
       "category": "disaster"
     },
     {
@@ -226,21 +244,21 @@
       "category": "disaster"
     },
     {
-      "title": "７月の熊本地震乗り越えたデコポン　今年も全国へ　水俣市で出荷式　熊本",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HR1NpdGRQb2FRNWkzMDJrYjlIOTB3TkZtWFZ2U3VLenl3WmFnakNUNU9EMEhGRWlYVDlaSEtaaHVpcnpuZmNTcERyY3h3WFdZRVdVNEFyNFQ2aXJKSElXTHlZSEh6VVNJRnhhcEM0a9IBdEFVX3lxTE5XZTI1N1dxMjl0TkFpOWF5SVBqbTBMaG9raGFMTVk0MTZVTXdMNjl6LXlvQlFyUDNKc240VlFfYjVhbWJpVVdOeE9uU3YwYU82dkxac1BrSTV3NzJMR0VmOW9DZnM1eDJMOGF0WHdnZDFZZzlK?oc=5",
-      "pubDate": "2026-11-28T08:05:00.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "７月の熊本地震乗り越えたデコポン　今年も全国へ　水俣市で出荷式　熊本  ｄメニューニュース",
-      "category": "disaster"
-    },
-    {
       "title": "７月の熊本地震乗り越えたデコポン 今年も全国へ 水俣市で出荷式 熊本",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkVXpyOTJ1MGhoSWFYdUV3NmZ3UTV1T0xZT2xXRWxydzBqSVQwamxyQzVQQlk4U2k3dTQzUTY2ZDREZm9RcElGQ2hDTzdybWUwZG9uYkpOX0xpcXUyM2d4dmZvNy1MRVk?oc=5",
       "pubDate": "2026-11-28T08:05:00.000Z",
       "sourceName": "地元メディア",
       "type": "local",
       "description": "７月の熊本地震乗り越えたデコポン 今年も全国へ 水俣市で出荷式 熊本  TBS NEWS DIG",
+      "category": "disaster"
+    },
+    {
+      "title": "７月の熊本地震乗り越えたデコポン　今年も全国へ　水俣市で出荷式　熊本",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HR1NpdGRQb2FRNWkzMDJrYjlIOTB3TkZtWFZ2U3VLenl3WmFnakNUNU9EMEhGRWlYVDlaSEtaaHVpcnpuZmNTcERyY3h3WFdZRVdVNEFyNFQ2aXJKSElXTHlZSEh6VVNJRnhhcEM0a9IBdEFVX3lxTE5XZTI1N1dxMjl0TkFpOWF5SVBqbTBMaG9raGFMTVk0MTZVTXdMNjl6LXlvQlFyUDNKc240VlFfYjVhbWJpVVdOeE9uU3YwYU82dkxac1BrSTV3NzJMR0VmOW9DZnM1eDJMOGF0WHdnZDFZZzlK?oc=5",
+      "pubDate": "2026-11-28T08:05:00.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "７月の熊本地震乗り越えたデコポン　今年も全国へ　水俣市で出荷式　熊本  ｄメニューニュース",
       "category": "disaster"
     },
     {
@@ -316,21 +334,21 @@
       "category": "disaster"
     },
     {
-      "title": "熊本地震ボランティア４万５千人 依頼件数減るも、派遣待ち絶えず",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1T0VJeVB3S2VyYjM4Vk5Qc3o5VTF5NXR6eFFjMkZZQkg3OVJnWVlOdHJ4U3F6OEJQZmNZc1VUcWRlQUwtYjRQRG9vVWlILWk1N1dqY0JoNW1lYXVxY3c?oc=5",
-      "pubDate": "2026-11-28T07:23:03.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "熊本地震ボランティア４万５千人 依頼件数減るも、派遣待ち絶えず  新潟日報",
-      "category": "life"
-    },
-    {
       "title": "熊本地震ボランティア4万5千人 依頼件数減るも、派遣待ち絶えず",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14UU9yT0xhWk15S3luWGNZbmtmdXRHak5qUG5xXzVVeWtybE5NdmJCQUl2Sk9fVDZ3WnFtQ1ZiQUprcFdiQmNTcFRHLWNvaHVvQUx6V0dR?oc=5",
       "pubDate": "2026-11-28T07:23:03.000Z",
       "sourceName": "地元メディア",
       "type": "local",
       "description": "熊本地震ボランティア4万5千人 依頼件数減るも、派遣待ち絶えず  西日本新聞me",
+      "category": "life"
+    },
+    {
+      "title": "熊本地震ボランティア４万５千人 依頼件数減るも、派遣待ち絶えず",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KVW90VGxnOTc1ZFVCb2pRb01Id1hyQVV4S2dDZTh1TjRkM0RuZTJaNzA0UHRhM2hja2hFc1VNSWl3VlU2SnlLdnNZVkduN0dfaFZFMnYxSjduaTRFdnc?oc=5",
+      "pubDate": "2026-11-28T07:23:02.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "熊本地震ボランティア４万５千人 依頼件数減るも、派遣待ち絶えず  沖縄タイムス社",
       "category": "life"
     },
     {
@@ -367,6 +385,15 @@
       "sourceName": "熊本日日新聞",
       "type": "local",
       "description": "【速報】水俣市など震度1  熊本日日新聞社",
+      "category": "disaster"
+    },
+    {
+      "title": "【地震】熊本県内で震度1 熊本県天草・芦北地方を震源とする最大震度1の地震が発生 津波の心配なし",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wVllSMTZIQ01aeTdyanQzU3dnaVRlZ1RqUlhfbGxzS0xlU1Qycy16Yjd6cFlheGhwaTJRYzM4UW1acjE4bjZEUl9uZ1NoaW5sVEQtWXBaTjhET0VMckRGOVBlYV9sSldqb1c4T0djRXJ2djFDVmZuN3VWbExNSVE?oc=5",
+      "pubDate": "2026-11-28T07:18:01.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "【地震】熊本県内で震度1 熊本県天草・芦北地方を震源とする最大震度1の地震が発生 津波の心配なし  Yahoo!ニュース",
       "category": "disaster"
     },
     {
@@ -424,6 +451,15 @@
       "category": "disaster"
     },
     {
+      "title": "熊本地震4か月 避難所に700人超 「寒い時期 体調注意したい」",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vU0R2UU5kRy1GX1d1UzhoUUdUZXVnTVBTaGtMYjlYbHFLbTJteFN6MzFHRXRwSWY2WFVnU21vMzdXLV94QlZYMlo1dmw3VmZjOHMzUkUyVVdhM2VKVW5r?oc=5",
+      "pubDate": "2026-11-28T04:41:31.000Z",
+      "sourceName": "NHK",
+      "type": "local",
+      "description": "熊本地震4か月 避難所に700人超 「寒い時期 体調注意したい」  NHKニュース",
+      "category": "life"
+    },
+    {
       "title": "熊本地震 災害関連死の申請相次ぐ",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qSnVDVXJualluSjhxRnF4a2hmRXUzanlBNHFYV2J4eU9YVjJFNUxNV3pVNzJESk9wMGJPWEhHS1hoY1IydzZrd2lLbUVWd0l1?oc=5",
       "pubDate": "2026-11-28T04:16:54.000Z",
@@ -451,6 +487,15 @@
       "category": "life"
     },
     {
+      "title": "熊本地震4カ月、関連死6人申請相次ぐ 長引く避難、健康ケア課題",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lSm02VzRGblc4cC1oQXZvWXRDUXlIVGF0M1NPNGdvUmp6SmpkUkdVVWxuZklUZUlOYmNHMG1yaFQ1TWZYRFZ4RlY3VWZ6eTAzUTdIQ0U2dGRGQzVHUnd4cWJpeW1qX3NRMmsyY05hTDFUZEE0WlE?oc=5",
+      "pubDate": "2026-11-28T03:22:50.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "熊本地震4カ月、関連死6人申請相次ぐ 長引く避難、健康ケア課題  産経ニュース",
+      "category": "life"
+    },
+    {
       "title": "震度1 熊本県天草・芦北地方 2026年11月28日11:57ごろ 地震詳細",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNmhoSHgteDJBbk1nQS1RT3ZTNUo3THA3T2J0X1kzR2s3VFZaaFRkd2wzSFUtOU1DV3JGeWdETDJkSnJma1dGY2h4WTJaRTdLdmRRZmtxSXR1bnByZUxIWmJ4ZVdXX1pYWXd2VnBibmRwcTF2ek1Qek9wVV9jZTBnaFVR?oc=5",
       "pubDate": "2026-11-28T03:07:39.000Z",
@@ -470,7 +515,7 @@
     },
     {
       "title": "熊本地震 きょうで４か月 寒さ増す被災地 求められるボランティア活動",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PeTRCYnhkdU1wMVp0OTdNV2xPODBuQUsxOExYNl93T3dZOFdNZGlTU3J2OGFfMVcwNzl6aUtCMVNReGE1OW5kUkotNWt6TnJ4Y0ZkZXRpTUNwUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VeHBDU0NXZWZPZzlnN084OElwVS1VSm1pLWNjaFVxWUFldlNkZmpnOXpjb3pmdWdIMV8zcU1Vby05d3psNkVCOHN2MFJfajdRMk45YzZhdklvc1RQVFE2RXlvTlNEaEk?oc=5",
       "pubDate": "2026-11-28T03:05:00.000Z",
       "sourceName": "地元メディア",
       "type": "local",
@@ -485,15 +530,6 @@
       "type": "local",
       "description": "熊本地震　きょうで４か月　寒さ増す被災地　求められるボランティア活動  ｄメニューニュース",
       "category": "life"
-    },
-    {
-      "title": "【地震】熊本県内で震度1 熊本県天草・芦北地方を震源とする最大震度1の地震が発生 津波の心配なし",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxTGp2ZnJKVkZWYldKQV9fTzNQTTlMR1hMVzNjSjVLZnZDdHVZNmU3Ql9UOFlOMTlzTnBQbEMwZFRoWlJ5Sk16aXRGNl9CUEdvdkdNTS10MXE3Rnd3Ry0yQWt5dUtndVRBcDFvR2dhVTBvWjZuYVVsLWVibklmNTQ?oc=5",
-      "pubDate": "2026-11-28T03:01:01.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "【地震】熊本県内で震度1 熊本県天草・芦北地方を震源とする最大震度1の地震が発生 津波の心配なし  Yahoo!ニュース",
-      "category": "disaster"
     },
     {
       "title": "ゆがむレール、崩れそうな駅 九州新幹線、地震から復活までの52日 [2026年熊本地震]",
@@ -550,6 +586,24 @@
       "category": "infra"
     },
     {
+      "title": "熊本地震関連死６人、申請相次ぐ",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyeElwdE1uSkdfOV8zSTlSWTJvMTJJbjlnN0p0RUI2ZHNxMlUwZ0tzRUxDbS1zbEpOVEJZQ1pDXy1UTExfTGR2ckt2aW92QnVXSENaWGpvX0RoSWM?oc=5",
+      "pubDate": "2026-11-28T01:30:21.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "熊本地震関連死６人、申請相次ぐ  下野新聞社\n熊本地震関連死６人、申請相次ぐ 避難生活４カ月で健康ケア課題  新潟日報\n熊本地震 災害関連死の申請相次ぐ  Ya...",
+      "category": "life"
+    },
+    {
+      "title": "熊本地震関連死6人、申請相次ぐ 避難生活4カ月で健康ケア課題",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96SDdabEcya194cUc3Q1Njdk1pdDRiT1pMcjQ0Tzl1X3hleXQ3VG9ZRFNYeWtFNjlHYTRTWkNDZ0E2TmJYUVdZcFhSWQ?oc=5",
+      "pubDate": "2026-11-28T01:24:00.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "熊本地震関連死6人、申請相次ぐ 避難生活4カ月で健康ケア課題  47NEWS",
+      "category": "life"
+    },
+    {
       "title": "(熊本地震2026)被災地で奮闘する党員、支持者 発災から4カ月 住まい確保やなりわい継続へ 2026.11.28付",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUXd3QV9YVEx5dzg1Z0xMaXVmSUlkVE1fWWpFcU1KZWtQbEcwTXBPbng4MUM2dDdpeE41N0RZVkttVWh3a2kzcFU0eHNQLWx4QTVnSWFtR1dtbnRMenZaTUxROW1jUDNNdVN4VGJn?oc=5",
       "pubDate": "2026-11-28T01:21:37.000Z",
@@ -575,24 +629,6 @@
       "type": "local",
       "description": "熊本地震関連死6人、申請相次ぐ 避難生活4カ月で健康ケア課題 (共同通信)  Yahoo!ニュース",
       "category": "life"
-    },
-    {
-      "title": "熊本地震関連死6人、申請相次ぐ 避難生活4カ月で健康ケア課題",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wUG5JbXBKTmlBUjZDY3BZTGdpOHBfQUVUd25QdDFWUzVkbnN3dE1ON2ZDRTNBY2swb0dMTy1Gd1ZUR0VfOTVrRzRCYVNoQQ?oc=5",
-      "pubDate": "2026-11-28T01:16:38.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "熊本地震関連死6人、申請相次ぐ 避難生活4カ月で健康ケア課題  NEWSjp",
-      "category": "life"
-    },
-    {
-      "title": "熊本地震関連死６人、申請相次ぐ",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Wbk9OdWs4eFRqU2pmNmNZVmQ5enFoME9yZUIyOXlJSGtuSWZ0NHpZZnhPZjB3Tmt3eTNwU0w1MnI2VXA5LUlFbEs1YVN0UjVpOWNYTVVpYWhTU1U?oc=5",
-      "pubDate": "2026-11-28T01:16:33.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "熊本地震関連死６人、申請相次ぐ  山陰中央新報デジタル",
-      "category": "disaster"
     },
     {
       "title": "熊本地震関連死６人、申請相次ぐ 避難生活４カ月で健康ケア課題",
@@ -863,45 +899,9 @@
       "type": "local",
       "description": "清水建設社内ベンチャー、熊本地震の避難所運営に施工管理の知恵  日本経済新聞",
       "category": "life"
-    },
-    {
-      "title": "「勘弁してくれよ」酷暑に少雨を経て迎えた“収穫の秋”熊本地震から4カ月",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FUEMtYy11cFAtMWZPcW9TejJGT2NobEtLY1NTQ0dhSERaRGlnRGR1SUpsbXVCOVhqVkZjeE9oZl9jcDljQTRVTmVSRG4wNXlGbWQzU09NM1FZWFFlSFZrbTFadElPTGNrSDlXRzdtZ3h3Zw?oc=5",
-      "pubDate": "2026-11-27T15:11:00.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "「勘弁してくれよ」酷暑に少雨を経て迎えた“収穫の秋”熊本地震から4カ月  テレ朝NEWS",
-      "category": "disaster"
-    },
-    {
-      "title": "熊本地震から４カ月・復旧復興に決意あらた・・・金子恭之前国交大臣｜くま経 フォトレポート",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUZfaEFmREhlQkpJWDhYWktjZWVFVUV5YUgyTmtfRF9TUEVIb1RpOXBsT0w5NGw3Z1h5ekhhVHBOLW1CNEdkSVEyenJiV0hwTEZ6S2taM0ltMEExem1ERHJOV2FFTWlZVEQ3ZlM2Nk1zMWdpV2NzelFIdUtwUlhHeWx0c0RSZUw5MFpTOXNGZnpvNS12M1R3NDluNEM4MzAxam0tblY5eUMxVmFv?oc=5",
-      "pubDate": "2026-11-27T15:01:00.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "熊本地震から４カ月・復旧復興に決意あらた・・・金子恭之前国交大臣｜くま経 フォトレポート  くまもと経済",
-      "category": "infra"
-    },
-    {
-      "title": "熊本地震の仮設住宅、3割弱は年明け以降に完成 県が見通し",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwY2tZWFZSTWR1RkNZVm9SbExNeHNHOGgtbC1aU0pBT2ZqNjRGS21JaThXMHNrVmJnX2twNTRleHc3OWF0a1JlOGlxdXlNamY2SkFudzFwZ28taVZuOHhjczlFMnJ0ZUVndklITw?oc=5",
-      "pubDate": "2026-11-27T13:08:57.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "熊本地震の仮設住宅、3割弱は年明け以降に完成 県が見通し  日本経済新聞",
-      "category": "life"
-    },
-    {
-      "title": "【令和8年熊本地震に伴う経済支援】家屋が被害を受けた寮生様を対象に最大8か月間の寮費・管理費を減免",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fdDU3Mll2VURyS2xaM0RvbS15VFdCTW1KWlJjYjhYQ2wydkpEQzJxaHpOX0txaEl4a3pKUUs1Rk1lRjA3Q0M5MUJvX1htcFF1Tm1EeUlQS1JZd0pxampPTHNyZXY5ZkFJ?oc=5",
-      "pubDate": "2026-11-27T12:30:28.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "【令和8年熊本地震に伴う経済支援】家屋が被害を受けた寮生様を対象に最大8か月間の寮費・管理費を減免  ニコニコニュース",
-      "category": "life"
     }
   ],
-  "lastSuccess": "2026-11-28T21:22:22.114Z",
-  "lastAttempt": "2026-11-28T21:22:22.114Z",
+  "lastSuccess": "2026-11-29T02:28:00.389Z",
+  "lastAttempt": "2026-11-29T02:28:00.389Z",
   "fetchOk": true
 }
