@@ -1,6 +1,123 @@
 {
   "items": [
     {
+      "title": "週刊地震情報 2026.12.6 熊本県天草・芦北地方で震度4 7月の地震の活動域",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qamdoMTduUTBGMkUzSkduUU9JamN3emdXTGNNa2FJQWV3SDRiR013YXVscXVHZEs2cUVhMms3dEVwWlQ5Y2I1ZE82SzJQYWNtNFBvRQ?oc=5",
+      "pubDate": "2026-12-06T01:09:00.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "週刊地震情報 2026.12.6 熊本県天草・芦北地方で震度4 7月の地震の活動域  ウェザーニュース",
+      "category": "disaster"
+    },
+    {
+      "title": "赤坂芸者・育子さん、熊本地震の復興募金を県知事に届ける",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDVWQ1LU05aFg4RDVTSWNnblNOMl9EWVNUZU94b3U4dzU0Rl9aUThqTllhTUsyUkc1a0JITWtWd3VNNEVIaEhONEN2bWNUQjg?oc=5",
+      "pubDate": "2026-12-06T01:08:33.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "赤坂芸者・育子さん、熊本地震の復興募金を県知事に届ける  赤坂経済新聞",
+      "category": "disaster"
+    },
+    {
+      "title": "10年前の詳細記録、教訓に 「熊本地震あの時何が」 熊本日日新聞社編【わたしの三つ星】",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xU094NlRNTUxpeS1GZlRQZ1ptemFzVzJDUjd0bzFJdklqQUdxUWRuYklseWJvTGdCZVNsODdEeTNob0hsTlBjZzNkSkF0M28?oc=5",
+      "pubDate": "2026-12-06T01:00:00.000Z",
+      "sourceName": "熊本日日新聞",
+      "type": "local",
+      "description": "10年前の詳細記録、教訓に 「熊本地震あの時何が」 熊本日日新聞社編【わたしの三つ星】  熊本日日新聞社",
+      "category": "disaster"
+    },
+    {
+      "title": "【地震】熊本県内で震度1 熊本県天草・芦北地方を震源とする最大震度1の地震が発生 津波の心配なし",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xWTBhdHVkcEVqRjY2eHNpUXZqdVA4OGgzNVNBSDF4bDlUay1VdEhpdTkzWTBSM1A4S2VURlRfVXJ1bVBtb2NiXzVDYTlmZmpGZ20wbFl3?oc=5",
+      "pubDate": "2026-12-06T00:43:30.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "【地震】熊本県内で震度1 熊本県天草・芦北地方を震源とする最大震度1の地震が発生 津波の心配なし  KAB 熊本朝日放送",
+      "category": "disaster"
+    },
+    {
+      "title": "震度2 熊本県熊本地方 2026年12月06日09:31ごろ 地震詳細",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ210TW9RbUlzNExRamdUdTQ1alZ1cEJjdkdtLUdCd3FOT3RaLUp3OTNOYWVMcXl6WkNDdy1nSHhqblFSSC1HSXZQYmtuUExvMzRVYUNvRjhsc0J0LUZRM3FWbFV4Z2t3eWF6Uk1CRkNCWXdQRURTelQzbV9zNXBic2dR?oc=5",
+      "pubDate": "2026-12-06T00:39:39.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "震度2 熊本県熊本地方 2026年12月06日09:31ごろ 地震詳細  TBS NEWS DIG",
+      "category": "disaster"
+    },
+    {
+      "title": "【速報】八代市で震度2（熊本日日新聞）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Obk5qcl9pTFZ0b2FPbU5UWkNiVV9sUnNmYmhQZVhWLWV4VGVjZWhMc1RVbVB3YVBSbUdLU1RlYTZiNlAwX19OZVRNSFN6SzdsSkNKTl9mZngydnlhRU9va0FBRXVIX2FDVzhmWklqZ1A1ZS1LMkVhYlBnWURhc0E?oc=5",
+      "pubDate": "2026-12-06T00:39:24.000Z",
+      "sourceName": "熊本日日新聞",
+      "type": "local",
+      "description": "【速報】八代市で震度2（熊本日日新聞）  Yahoo!ニュース",
+      "category": "disaster"
+    },
+    {
+      "title": "【速報】八代市で震度2",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTWY5c1hNNUZsdEtkSWpiVWpvWnc4VXlwajhCNjRVaW1nWXN2cnJvQ1duWnJ3NEtmSEhCbUFHdnhxc3huQ0RNWUs2aHp3OUo1am9FM3gzdEE2OWhBY3FZb0dnY0JLZ2Z3Z2h2emJpVTR1RHFLRkQwUlc1UHFfY0FtTzNB0gGHAUFVX3lxTE5hWWNjcWJfSHR2ZUpnelJRT2pZLWJqU1p4cmplSnlmQnBJMUdmQWZzamE2NTRLc1A0aG9WUVZ5YkFRY1dxdHhRdkhTRHhPRFlHUDJCLWJJNjJla29QT3BiWTlqUHE2TGdXSjdmb0VQb0JUcDNkTkQ3QXdqMmxuMW1Heno1eVE5Zw?oc=5",
+      "pubDate": "2026-12-06T00:36:00.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "【速報】八代市で震度2  ｄメニューニュース",
+      "category": "disaster"
+    },
+    {
+      "title": "【速報】水俣市で震度1",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80MDJIS0VVcjQ0VHEzN3BEU3A1RUdDU1E3WG9SeHpnMFBUeGM1Rlo5dkZMVWZ0OVZSMlFGVk9jazNYNWJScnd0a29BWmRwSGM?oc=5",
+      "pubDate": "2026-12-06T00:33:45.000Z",
+      "sourceName": "熊本日日新聞",
+      "type": "local",
+      "description": "【速報】水俣市で震度1  熊本日日新聞社",
+      "category": "disaster"
+    },
+    {
+      "title": "特産干し柿が最盛期も、地震被害で柿むく人足りず 熊本・宇城",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0TFBfZi1sdDhrbUMycjN6NUQ5QVJ6Q1RRbHpGelVSQ051U3N0ZV9zeGZIbkU3WUhtWllja2toN3NTTnhESnJ6QWxVeVdETUptbkpJZkVmMEFuQmlwZG03RlJGcGdGNC1T?oc=5",
+      "pubDate": "2026-12-05T23:45:00.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "特産干し柿が最盛期も、地震被害で柿むく人足りず 熊本・宇城  毎日新聞",
+      "category": "disaster"
+    },
+    {
+      "title": "【速報】八代市など震度2（熊本日日新聞）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGaDZNZ0hpQ3luR3ptcGNaeWtCUFBXVmViLV9ZQUZUOXd6NnVvdndzNHJOTzVKRDdoUGx3dm5DNUFuQXBZMXRiSHVoTW54X0s4OWRyZzdRcUcydDE1X21lX2hPSE9ONTBVUzYwRFJjNUhOa1lIV0FPU2JWc3QtMms?oc=5",
+      "pubDate": "2026-12-05T23:19:22.000Z",
+      "sourceName": "熊本日日新聞",
+      "type": "local",
+      "description": "【速報】八代市など震度2（熊本日日新聞）  Yahoo!ニュース",
+      "category": "disaster"
+    },
+    {
+      "title": "【速報】八代市など震度2",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WRDluWGhPVlN6NldMeFpxdS1PUzNkREhCOWVZSVIzRmRqSlU5aDdLUUkyOVE5cUFLQ1NIbEN0VWJwTGJkaU04eHE0elJhQTQ?oc=5",
+      "pubDate": "2026-12-05T23:12:49.000Z",
+      "sourceName": "熊本日日新聞",
+      "type": "local",
+      "description": "【速報】八代市など震度2  熊本日日新聞社",
+      "category": "disaster"
+    },
+    {
+      "title": "【地震】熊本県内で震度2 熊本県熊本地方を震源とする最大震度2の地震が発生 津波の心配なし",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hV1Rtbml3aDgxVGJIaGczelZXenVHN1ZReDRsd3BnakJXRkkySm1mQWE5RXBad0tNSURnS2k1M1FyVFlHYzg4MFZsX2ZnQ0xQQUh1WkduNXE1bHdXQ0IySUlrU0h0TVB6YzZjUzdfTWstamhlM3ZScmpDQXZSbU0?oc=5",
+      "pubDate": "2026-12-05T23:12:00.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "【地震】熊本県内で震度2 熊本県熊本地方を震源とする最大震度2の地震が発生 津波の心配なし  Yahoo!ニュース",
+      "category": "disaster"
+    },
+    {
+      "title": "熊本地震 避難所の環境格差はなぜ生じた？ 現場判断に差 柔軟な対応を 県立大・佐藤准教授 ／熊本",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VVVNaUERnLWMtS3g5WTl1MFJqbGJmcHNZZThlaUVmaUFrSzNVQVpUbXZkY3d0VUhjbDlUeEs5NkRiWWVRT3V4YVlLcUNCVXBuV3hUenJqMy1lbFk1VFBwdFJUMUMyMzgx?oc=5",
+      "pubDate": "2026-12-05T20:03:09.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "熊本地震 避難所の環境格差はなぜ生じた？ 現場判断に差 柔軟な対応を 県立大・佐藤准教授 ／熊本  毎日新聞",
+      "category": "life"
+    },
+    {
       "title": "【阪神】大竹耕太郎「すごく応援してもらっている」地震被害の地元・熊本県を励ます活躍誓う",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KYW15OVY4OTc4SHdWU3NMbFNTTmhndGFMRVNNeW11OW5vRkFiQkN6SXhiQlVnbmc1eDhlQmUyQzNvRUhMOXJWSVVDUGJ2WHAzOVlUcE9zV0ZLc2FLVTgzY1ZNVzVLd0Q4YXJHQ2pfQzbSAXhBVV95cUxPMWZ0NkNRR3NpT3pUa2hudVRVeUk2QXVUajBHS2V3UzRlZ2RhQkpTVk5WNHB5UWxJWDdodWVMZlc1MkFsZXZoVGk3WWdzczlZa2N0MVhNUFVpcGUxUm5OMmVxdnlNV2txYnhKZXFCVU8wZXNhZ2tMMEw?oc=5",
       "pubDate": "2026-12-05T20:00:00.000Z",
@@ -10,21 +127,21 @@
       "category": "disaster"
     },
     {
-      "title": "地震被災で「練習量3分の1」…熊本県代表の松橋、男女そろって3年連続出場 全国中学校駅伝 13日号砲 (熊本日日新聞)",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNTFjTEFoR1NQdUVzcFlxemw2NE9ManU4aERTZTFCcklHM2w0UHNuVlZ0a19hSUFyVklMaXBGLWN4N29xcEk3NkRCMTJUa2RpWEZMckE0dDlxNDBrTnRuLV9wVG9UeHhpenBQSlNiRVdkaHB6SnRPRlRtNWFtd2YySE9oY3dfb1gtNlVFRkNn?oc=5",
-      "pubDate": "2026-12-05T13:35:22.000Z",
-      "sourceName": "熊本日日新聞",
-      "type": "local",
-      "description": "地震被災で「練習量3分の1」…熊本県代表の松橋、男女そろって3年連続出場 全国中学校駅伝 13日号砲 (熊本日日新聞)  Yahoo!ニュース",
-      "category": "disaster"
-    },
-    {
       "title": "地震被災で「練習量3分の1」…熊本県代表の松橋、男女そろって3年連続出場 全国中学校駅伝 13日号砲（熊本日日新聞）",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OZkF3RFRFY2JFbVV5M3gyd3l1WG1YVE53bkxHZFNXUHkyWkI1NmF1dV9CN1ZIX05EN0d3d294UWNlMjBTYkVJcEV0dHUzOHJMaExHY3VLQ0lHeTM4VzExVVhrbDRzQzdGV2dsNE9td1hmQWlOWUI1b0cyeEptMmc?oc=5",
       "pubDate": "2026-12-05T13:35:22.000Z",
       "sourceName": "熊本日日新聞",
       "type": "local",
       "description": "地震被災で「練習量3分の1」…熊本県代表の松橋、男女そろって3年連続出場 全国中学校駅伝 13日号砲（熊本日日新聞）  Yahoo!ニュース",
+      "category": "disaster"
+    },
+    {
+      "title": "地震被災で「練習量3分の1」…熊本県代表の松橋、男女そろって3年連続出場 全国中学校駅伝 13日号砲 (熊本日日新聞)",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNTFjTEFoR1NQdUVzcFlxemw2NE9ManU4aERTZTFCcklHM2w0UHNuVlZ0a19hSUFyVklMaXBGLWN4N29xcEk3NkRCMTJUa2RpWEZMckE0dDlxNDBrTnRuLV9wVG9UeHhpenBQSlNiRVdkaHB6SnRPRlRtNWFtd2YySE9oY3dfb1gtNlVFRkNn?oc=5",
+      "pubDate": "2026-12-05T13:35:22.000Z",
+      "sourceName": "熊本日日新聞",
+      "type": "local",
+      "description": "地震被災で「練習量3分の1」…熊本県代表の松橋、男女そろって3年連続出場 全国中学校駅伝 13日号砲 (熊本日日新聞)  Yahoo!ニュース",
       "category": "disaster"
     },
     {
@@ -64,15 +181,6 @@
       "category": "infra"
     },
     {
-      "title": "令和8年熊本地震復興支援「マティアス・キルシュネライト チャリティー・ピアノリサイタル」｜お出かけ情報",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YbndvZXJDNm1ZX0JsQ3YtZHl0UEpDaF84TzF4RWtteGFETEpoUGpLa1RVZ08tX2hhYVlfLUlJM0FaOUIxY3lfYXZhWQ?oc=5",
-      "pubDate": "2026-12-05T10:21:53.000Z",
-      "sourceName": "熊本日日新聞",
-      "type": "local",
-      "description": "令和8年熊本地震復興支援「マティアス・キルシュネライト チャリティー・ピアノリサイタル」｜お出かけ情報  熊本日日新聞社",
-      "category": "life"
-    },
-    {
       "title": "＜2016年熊本地震＞震災10年、南阿蘇村に祈りの明かり「灯物語」 東海大生と住民が交流",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QMkFvd3JscF9seF9Jcy1nT0w1UkN5cG1NamRQaG5veFREd2RzdlhtZU5FbDJxcHRrb3pKWlptNDlvZWJrWGJ4RTVPSTBLYVk?oc=5",
       "pubDate": "2026-12-05T10:00:00.000Z",
@@ -100,21 +208,21 @@
       "category": "disaster"
     },
     {
-      "title": "熊本商業高校と山崎製パンのコラボランチパック 「熊商デパート」で先行販売 売り上げから熊本地震の復興へ寄付も",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzdTVlVTNYRmJrWGFQMTFDSlFNZnJJQ05Ld2dJbkg2LW90OHZ3Slg3cUtjbHdlNW1Ma01DYlQ1bGhKQWczQ3drOVFpV0hZT3E2OVNHUGZVMm9Ka2ViLXdqbFF4QjZNYmVEVkh5UG5sUVdlWWFTMWplMTNwV0stbVk?oc=5",
-      "pubDate": "2026-12-05T09:08:13.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "熊本商業高校と山崎製パンのコラボランチパック 「熊商デパート」で先行販売 売り上げから熊本地震の復興へ寄付も  Yahoo!ニュース",
-      "category": "disaster"
-    },
-    {
       "title": "熊本地震で被災して“一人ボール遊び”を覚えた才媛が雪に大はしゃぎ 釧路市動物園のマルル（スポニチアネックス）",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xN0JHOHJkd0lOaUxrWmt0RzA3b2pJbk5rREZGY0UwUVJMeVRsZzNYQ01BbzlUYXctTXdXZHlMOWhiUzRRUXAyeVZwR0NzUDhDUmlIc0lxYTZreklZamhiZ29heW5WdEJqcTU5WHFGbnUwc0dXaWprVnJFNGVOVXM?oc=5",
       "pubDate": "2026-12-05T07:13:57.000Z",
       "sourceName": "地元メディア",
       "type": "local",
       "description": "熊本地震で被災して“一人ボール遊び”を覚えた才媛が雪に大はしゃぎ 釧路市動物園のマルル（スポニチアネックス）  Yahoo!ニュース",
+      "category": "disaster"
+    },
+    {
+      "title": "熊本商業高校と山崎製パンのコラボランチパック 「熊商デパート」で先行販売 売り上げから熊本地震の復興へ寄付も",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZXzJTZl9qLXJXd1BzN2Q4UTlrMmFmb28xSVBsZ0laTkU4VWJueFJOVW8wYTZmdFFYWGhXTlB5S3pLa2dGYVRETGpTeG1kRjBIbE4tYzRXMWtWR0YwVVY1eFlxZGxfY28?oc=5",
+      "pubDate": "2026-12-05T06:40:00.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "熊本商業高校と山崎製パンのコラボランチパック 「熊商デパート」で先行販売 売り上げから熊本地震の復興へ寄付も  TBS NEWS DIG",
       "category": "disaster"
     },
     {
@@ -191,7 +299,7 @@
     },
     {
       "title": "「橋が落ちたら、自分も死ぬかもしれない」熊本地震の夜、恐怖に震えた市職員が補修に人生を懸けた…1000円の材料から始まった“橋DIY”20億円超削減の奇跡（集英社オンライン）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OYS1jS3RzYWViUkl5M0dNUDR5Y09BMkFVb3RWWDZNQ3JaX2NRYm85RDRqWmZtTFh6MmRzZWE2bFowYkdCbjdweFZXTVJWRGRESXc2cm81SkNBZm1nZ0pOMkx6LUQ1NGpTX0hWQTV6SmFwM0lTeGZ6RU96NjFfenM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUTBLMkVueHVESEFDeTY0TjN2LVpnejdVQm1qUEk4eFgwbThTcnRSVU9KazB2NkdRazVfOXMteWdyUUxTV0NBbzlJUDBKWHlhS2QwQkVWMnJtbUw0aUFzbm5DSkFVcGIwQW5sSmZYUzdvSjhaV1d6TUFHclpsSnFKSWVfYm1GajBR?oc=5",
       "pubDate": "2026-12-05T02:00:35.000Z",
       "sourceName": "地元メディア",
       "type": "local",
@@ -200,11 +308,11 @@
     },
     {
       "title": "「橋が落ちたら、自分も死ぬかもしれない」熊本地震の夜、恐怖に震えた市職員が補修に人生を懸けた…1000円の材料から始まった“橋DIY”20億円超削減の奇跡",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Pa2NkNC1NcHBvdmQyUXpMUUoycURJaDJNbWd5ck4zSWRKNTE5Y3NjQnFzZXNkcWdxZEktZFNkZ3lORGhRQnBKZ3pLWjJEc1V4UUIw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XMkpuTGd0SmJFakNUYWpjOEdHUHVKVWFKMm8ySWdZbWVJdXFaTE5pYWwwc1VqR2VON3lzbkNSUzY0b3FVWUp4OFNnOWtjOGVPTFR2S0xkcTd4UkNLZ1JMYU1n?oc=5",
       "pubDate": "2026-12-05T02:00:00.000Z",
       "sourceName": "地元メディア",
       "type": "local",
-      "description": "「橋が落ちたら、自分も死ぬかもしれない」熊本地震の夜、恐怖に震えた市職員が補修に人生を懸けた…1000円の材料から始まった“橋DIY”20億円超削減の奇跡  集...",
+      "description": "「橋が落ちたら、自分も死ぬかもしれない」熊本地震の夜、恐怖に震えた市職員が補修に人生を懸けた…1000円の材料から始まった“橋DIY”20億円超削減の奇跡  I...",
       "category": "disaster"
     },
     {
@@ -669,7 +777,7 @@
     {
       "title": "熊本県備蓄の簡易ベッド 活用は1900台中20台に＜2026年熊本地震＞（熊本日日新聞）",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYZng2RFU2YjNHR0N1U1VBbmNkMnBFRGRYd1ZKWWF6Q0kzaWdJOU9YcEN4SUltbUhVMXN5elMyQmxOR1hGemdxanNRUkFkcGlrQURKTU1rSjQyOVlnWGRfNnlNT1FXbGc1XzBscE1ZM3l0MG1MQWhUNkVJNm43OHM?oc=5",
-      "pubDate": "2026-12-03T23:45:22.000Z",
+      "pubDate": "2026-12-03T23:49:30.000Z",
       "sourceName": "熊本日日新聞",
       "type": "local",
       "description": "熊本県備蓄の簡易ベッド 活用は1900台中20台に＜2026年熊本地震＞（熊本日日新聞）  Yahoo!ニュース",
@@ -758,7 +866,7 @@
     },
     {
       "title": "木村知事と細野防災大臣 討論番組で熊本地震の課題や今後の災害対応のあり方語る【熊本】（TKUテレビ熊本）",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1p6bHV1QWlNdzhCaEpMZ0pZX191a1Q2Q1NMTHI2SnZId25DdDlkZHhRd25VLTV4VHZIY2pFNEtmOXRWLUt0aGJZLXFZdEFwai1DS2N0enJCNXlXTGc5VzFrRTBCUXVOak90b2JsV1VfNmRVb0JRUGJocUJGMHY0OXY2VlFBYjNrZllYdXpR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CNkJtV2JSNkVvZ0dsWkQ5SDZWZy1HSTRkejFweTIxZHRFUGd5bDY1d1kxNUlTUWpmdUtpV3ZmRG41Q0E2UkgydVVmNjFhcWx5M3VOWkpVOHBVNTVaZkNHZjY3SlFnMENPS2tvX2dEM2xvT0toZVh1VmVvWDJLMnc?oc=5",
       "pubDate": "2026-12-03T13:34:01.000Z",
       "sourceName": "TKUテレビ熊本",
       "type": "local",
@@ -791,117 +899,9 @@
       "type": "local",
       "description": "[TKUニュース 26.12.03 12:00 ] 熊本地震後八代地域で初の就職フェア 解雇は県内６００人超【熊本】  TKU テレビ熊本",
       "category": "disaster"
-    },
-    {
-      "title": "八代市 宇城市など震度４ マグニチュード４．５【熊本】",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4UW5NNnJveTBZVVBPZklIZDlUMVhuNVpYMW9EUVdNN1pFTlk0ZDBRTEdRTmZRdE1mRy1MUUZ4a1hHUmpLalVsQmNVWGp0Q3U4bmxKdzI1dERoRVVpY2Fael9sbzAwMjBzMDdEb0l3?oc=5",
-      "pubDate": "2026-12-03T10:32:29.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "八代市 宇城市など震度４ マグニチュード４．５【熊本】  au Webポータル",
-      "category": "disaster"
-    },
-    {
-      "title": "熊本地震後八代地域で初の就職フェア 解雇は県内６００人超【熊本】（TKUテレビ熊本）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fcEpXSzl1MnMwODlOajZpUkZJZnRaVm1OMVlqcE0wdjBkVzdMWFR0aEthN0ozZ3dGUkN5cW9EQmUyTlhDNk5rc0JSa3VfYVNRbUllaG1NZTJkeHZkRzBKWGlDUDJxZmNpWHpEV1ZpMG5BU1RISFdGdjFlX0FvbWs?oc=5",
-      "pubDate": "2026-12-03T10:25:01.000Z",
-      "sourceName": "TKUテレビ熊本",
-      "type": "local",
-      "description": "熊本地震後八代地域で初の就職フェア 解雇は県内６００人超【熊本】（TKUテレビ熊本）  Yahoo!ニュース",
-      "category": "disaster"
-    },
-    {
-      "title": "10年前の地震で1歳の娘を亡くした女性 今も災害関連死を申請しない背景にある悩み（ＫＫＴ熊本県民テレビ）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RVk8xa0pkOVBxTVl5NmZHdG1sbjdaNWpVTWZXSGh0NUVneXJIN2lPdTlIdXRiY3BsMVpWUGRrbEg4dkZZSzFUbTBXdHR1TDF1ZjUtT2paMm5vZ1dIT0lFU0p4OGpQZTFfaTNBcG5WOGNRU3FKS0RST3E4dzc4WGc?oc=5",
-      "pubDate": "2026-12-03T10:22:00.000Z",
-      "sourceName": "KKT熊本県民テレビ",
-      "type": "local",
-      "description": "10年前の地震で1歳の娘を亡くした女性 今も災害関連死を申請しない背景にある悩み（ＫＫＴ熊本県民テレビ）  Yahoo!ニュース",
-      "category": "disaster"
-    },
-    {
-      "title": "10年前の地震で1歳の娘を亡くした女性 今も災害関連死を申請しない背景にある悩み (ＫＫＴ熊本県民テレビ)",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWVl4T3NJNmNQWGdMOEVRUy1VOE9OMEdTWnZqbHVfVHd6NE5ITmZjb2pHZUZnM3BDZFNaWldhRmFaWHRINlVPVkt0WGJoYTR6NVhNN19qRV9QdWFwSDg5V2FadUtIbHp6SXhqQjRMMkJILVY0TERseFJlaE9EMUhWMmU0VjVsbENfV3RoVlBn?oc=5",
-      "pubDate": "2026-12-03T10:22:00.000Z",
-      "sourceName": "KKT熊本県民テレビ",
-      "type": "local",
-      "description": "10年前の地震で1歳の娘を亡くした女性 今も災害関連死を申請しない背景にある悩み (ＫＫＴ熊本県民テレビ)  Yahoo!ニュース",
-      "category": "disaster"
-    },
-    {
-      "title": "10年前の地震で1歳の娘を亡くした女性 今も災害関連死を申請しない背景にある悩み（2026年12月3日掲載）",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81a0FPLVMyc0ZLN3p2eGwzSFVCYVp1T2Z3ODRZOUwyNll3Q21aeXlqNzh6MFFFTFhxNW5CaU45OUpuZ2VGcFVuSUVzbkRvSzFxTGk4dUFNc3VRcDFNUk85cHZBS2pDSUhyTzgxeURTempEZEZib2tNSTFiYw?oc=5",
-      "pubDate": "2026-12-03T10:22:00.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "10年前の地震で1歳の娘を亡くした女性 今も災害関連死を申請しない背景にある悩み（2026年12月3日掲載）  日テレNEWS NNN",
-      "category": "disaster"
-    },
-    {
-      "title": "【速報】水俣市など震度1",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwcFVzaXU2XzlRcU8wdThYUmZvTWxMVXV3anQzQXZlWkZNdzZQTk55QnlMQ0JWRE0tVURCdGU1NDdzekpJMnBBN3pTajAyYWs?oc=5",
-      "pubDate": "2026-12-03T10:03:16.000Z",
-      "sourceName": "熊本日日新聞",
-      "type": "local",
-      "description": "【速報】水俣市など震度1  熊本日日新聞社",
-      "category": "disaster"
-    },
-    {
-      "title": "【地震】熊本県内で震度1 熊本県天草・芦北地方を震源とする最大震度1の地震が発生 津波の心配なし",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nbURhV0U2alcydXZlbURHWEdjWFJacjVCN1BhR3hOY290aU9yVG9FYWVSVUNUaURUajNGTXlnNG9NaUhvYWFSMGV5MU9KNGdJbkYxcy1nSjE2MDRrNVJhc25xRl9sMjNBYVZOVXp6UXF2UTdCcXRpY3QwTzloVVk?oc=5",
-      "pubDate": "2026-12-03T10:02:00.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "【地震】熊本県内で震度1 熊本県天草・芦北地方を震源とする最大震度1の地震が発生 津波の心配なし  Yahoo!ニュース",
-      "category": "disaster"
-    },
-    {
-      "title": "熊本城や動植物園など市内14施設を無料開放！12月19・20日の2日間、全来場者が対象【熊本市】",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1ei15ZjZjd0NNZ3Y5dGkwNmJyYmVFNjhnY0lMNElJVGhwYUUzaUtTV1EwQkxlb3dGZUQ5b3JOY3NndEtFTno3bkVDLUFGeEM5N25nUW9RMVVRZw?oc=5",
-      "pubDate": "2026-12-03T10:01:00.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "熊本城や動植物園など市内14施設を無料開放！12月19・20日の2日間、全来場者が対象【熊本市】  TBS NEWS DIG",
-      "category": "other"
-    },
-    {
-      "title": "【災害支援・対策（iER）】災害は終わっていない ― 復興の過程で変わりゆく暮らしと、そこに生きる人々に寄り添う―",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TZS1qZ2dfZTNSbXVKcEhrSDJzc3dDWjNBZl9xN3BJc2VWLTRaRU4wTG9DSVhwSjhES080eDJsYmlBWm5iV2M0bjR6LWdRX1FlakIxOUVlQTYycklXM0c3T3Z6U2VfaC1kYVd4Vw?oc=5",
-      "pubDate": "2026-12-03T09:57:56.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "【災害支援・対策（iER）】災害は終わっていない ― 復興の過程で変わりゆく暮らしと、そこに生きる人々に寄り添う―  ジャパンハート JAPAN HEART",
-      "category": "life"
-    },
-    {
-      "title": "熊本県備蓄の簡易ベッド 活用は1900台中20台に＜2026年熊本地震＞",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04R1JMQWR0OTRLZU8zYi1YcDBCOHY4cnJlV2R5STkxQmhxbjQxOFcyeDN2T2tfSXFUUEZKVkdKMGJMUXR2ck9WYVY5VzJ3YzA?oc=5",
-      "pubDate": "2026-12-03T09:54:08.000Z",
-      "sourceName": "熊本日日新聞",
-      "type": "local",
-      "description": "熊本県備蓄の簡易ベッド 活用は1900台中20台に＜2026年熊本地震＞  熊本日日新聞社",
-      "category": "disaster"
-    },
-    {
-      "title": "熊本県備蓄の簡易ベッド 活用1900台中20台にとどまる ＜2026年熊本地震＞",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04R1JMQWR0OTRLZU8zYi1YcDBCOHY4cnJlV2R5STkxQmhxbjQxOFcyeDN2T2tfSXFUUEZKVkdKMGJMUXR2ck9WYVY5VzJ3YzA?oc=5",
-      "pubDate": "2026-12-03T09:54:08.000Z",
-      "sourceName": "熊本日日新聞",
-      "type": "local",
-      "description": "熊本県備蓄の簡易ベッド 活用1900台中20台にとどまる ＜2026年熊本地震＞  熊本日日新聞社",
-      "category": "disaster"
-    },
-    {
-      "title": "熊本県備蓄の簡易ベッド 活用1900台中20台にとどまる 〈2026年熊本地震〉",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04R1JMQWR0OTRLZU8zYi1YcDBCOHY4cnJlV2R5STkxQmhxbjQxOFcyeDN2T2tfSXFUUEZKVkdKMGJMUXR2ck9WYVY5VzJ3YzA?oc=5",
-      "pubDate": "2026-12-03T09:54:08.000Z",
-      "sourceName": "熊本日日新聞",
-      "type": "local",
-      "description": "熊本県備蓄の簡易ベッド 活用1900台中20台にとどまる 〈2026年熊本地震〉  熊本日日新聞社",
-      "category": "disaster"
     }
   ],
-  "lastSuccess": "2026-12-05T22:45:00.043Z",
-  "lastAttempt": "2026-12-05T22:45:00.043Z",
+  "lastSuccess": "2026-12-06T03:32:58.624Z",
+  "lastAttempt": "2026-12-06T03:32:58.624Z",
   "fetchOk": true
 }
