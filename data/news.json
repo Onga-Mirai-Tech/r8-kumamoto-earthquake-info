@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "title": "【地震】熊本県内で震度1 熊本県天草・芦北地方を震源とする最大震度1の地震が発生 津波の心配なし",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mRHc4b2FCazc3Zk1ITThscUdGV3UzYjh3MG9xR2p1TUlwR214dFJxQ2pNU1R2LVN5bjI5djZlazZSTHJuTHBpQVdtQjV3WWE3Y1R3ZEdB?oc=5",
+      "pubDate": "2026-12-19T22:03:53.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "【地震】熊本県内で震度1 熊本県天草・芦北地方を震源とする最大震度1の地震が発生 津波の心配なし  KAB 熊本朝日放送",
+      "category": "disaster"
+    },
+    {
+      "title": "【速報】八代市で震度1（熊本日日新聞）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HSHoxNmxpRzZtam5TYWtXV0FoaDQ4MFFSX1JfbGFYeGR0eEVCUk55VER6blVYeU9FT2MyVGF0MnVxRzBsbUNPOXlGUk5xX2hIbGVWNE9lNW8xUDJHSWJueUtVQlpBM0I1bTBKcTZLNVUyQXRqa0hPcXo4eFI3ck0?oc=5",
+      "pubDate": "2026-12-19T21:43:49.000Z",
+      "sourceName": "熊本日日新聞",
+      "type": "local",
+      "description": "【速報】八代市で震度1（熊本日日新聞）  Yahoo!ニュース",
+      "category": "disaster"
+    },
+    {
       "title": "【速報】八代市で震度1",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZOGh0LTE2Y3NTR05jUHkwSzJhT0d3NlFBa2ZyY0U4dWdaSngwa2p5RUQwcWdFREZacWVFUUplWGNuY3JkSzlSaGFjZlRCbGM?oc=5",
       "pubDate": "2026-12-19T21:35:52.000Z",
@@ -325,15 +343,6 @@
       "category": "disaster"
     },
     {
-      "title": "【地震】熊本県内で震度1 熊本県天草・芦北地方を震源とする最大震度1の地震が発生 津波の心配なし",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRMm9IQVpZR002eGRHcmdTMlVQalEtNFMzdlJRUFdfcVpPUGpndFhBSUZEUFEza0U3MXl6ZG1wT3ZoTTNHRE90ZkdGZFA2NlZ1T2N0V2R3?oc=5",
-      "pubDate": "2026-12-18T21:45:04.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "【地震】熊本県内で震度1 熊本県天草・芦北地方を震源とする最大震度1の地震が発生 津波の心配なし  KAB 熊本朝日放送",
-      "category": "disaster"
-    },
-    {
       "title": "【速報】水俣市など震度1",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmhocUdqRmRQbzBkRkJoalh4dFFHdGRJVmotSTBEMkFkVHItbGtnalpfd0k0RDI2MTA4dTZOUWpxV2VmaWgxTXhCaVY1ZjdzY0plUUpMRzNRblJQWi1IOF8tY1duWFBWeV9pdUNHMlFyc0RTVmFPc3ZqcTdjalRjSnlR0gGHAUFVX3lxTE1JQ2h2ZkVPUnNxdmpjZmtIRnlGYkJGZWNQT2hVTVZwdFlfekRLTjNnWHlNYnFMV1pfRENWY1g0aU9UeUdfdzg1aExRZ2FOdGpFMTU2cHFLb0VRWkVxVXFyckFVVFA5M0puMzc1aDUxdzZnQUMtcUNublpOSU5OZW9SWFRXbUhkQQ?oc=5",
       "pubDate": "2026-12-18T21:43:22.000Z",
@@ -641,7 +650,7 @@
     },
     {
       "title": "総額50億円!鶴屋百貨店で｢黄金展｣始まる 熊本地震からの復興を支援できる商品も (ＫＫＴ熊本県民テレビ)",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdmduajBlejN4cVRvamRKUHI4SDBPUUE4dm1JYnhmalR0TjhBTk0tNnR3bWFtQlpzTDNfT2VNaWhKaHNiSllaeXYxa1RGMUpYSldOUHhxZTNwMms4SXNNSXBhRUpES2YtYU05amFlT0ZTOHhGVWZmYnpUYTBuRVBoYnBVU0hDZEhuMy16eVpR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRU9SMWlqNFZOV3pzMUROR0x2dVdyMURDVlZRU3doblNJaUNBdUZORWFBVHJuS05CTlVUWjFJZTlXZE1yTVdXN3piak9zMWlnWnZZXy1xV0d1R2dvMUNHVXdGdXZnb0o5dlBBc2s4LW9ac2huY2FCd0lNNDAzYlR6Q2c3ZTVJdGR5enRvRjhR?oc=5",
       "pubDate": "2026-12-18T10:46:00.000Z",
       "sourceName": "KKT熊本県民テレビ",
       "type": "local",
@@ -722,7 +731,7 @@
     },
     {
       "title": "【直撃取材】防災庁が災害時の避難所｢TKBB48｣方針 地震を経験した県と熊本市のトップは (ＫＫＴ熊本県民テレビ)",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHdqTnMyN3YwMjBCNXZMbjk4MHl2VVRoWGxtUDJCcV84YVlEc1hNcHdNYmdoUTNFQXNZRFdTUWY0c2JDNFFfMzlvd1JRbW5fR3Y5V25yNVJ6VXRjSi1OYVViZlEyOVJtUExjVVk0YjJ1WVN5TG12ZGM2MDRURVZkU25qc1hrOVVycFUwVE53?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN1d3TGJKdHhLOElFaC0yY0dkcWNqYm5zOWZKWVhLZW53dXRlSm5CcVlqZDZ2aU1rZEtjbzJXUGlEcThRRmVzb01LSmpNdVB2VE44R1hoa0dpWEwydTQwUEJ6VTlUZkxEUmJ4c1VkQWZaNDJ6X1NmUjFzOXBxSjZHc1N0cGpIZEdWNnJwcGNR?oc=5",
       "pubDate": "2026-12-18T10:16:00.000Z",
       "sourceName": "KKT熊本県民テレビ",
       "type": "local",
@@ -890,18 +899,9 @@
       "type": "local",
       "description": "首相、熊本地震の復興激励  埼玉新聞",
       "category": "disaster"
-    },
-    {
-      "title": "首相、熊本地震の復興激励／ＪＡ幹部らに「頑張って」",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMHpOQXA3SDhNZVJ3SEk4eGFZTTc5QVJjZ0FGYnlxNExJZ0NmUnYzMDJvQzc1RF81VTJza2ZWNGxZbzNJUU9nTDNxMmk1REVILXAyeGZMdWQwZ1FETnlwWV96OVFrTlZNTGxQTmRzWm8xZDdlVE9qRmpyeUhvSFFiUHppOA?oc=5",
-      "pubDate": "2026-12-18T08:12:00.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "首相、熊本地震の復興激励／ＪＡ幹部らに「頑張って」  四国新聞",
-      "category": "disaster"
     }
   ],
-  "lastSuccess": "2026-12-19T21:43:57.692Z",
-  "lastAttempt": "2026-12-19T21:43:57.692Z",
+  "lastSuccess": "2026-12-20T00:06:28.924Z",
+  "lastAttempt": "2026-12-20T00:06:28.924Z",
   "fetchOk": true
 }
