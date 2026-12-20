@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "title": "熊本地震の住宅・インフラ被害1.1兆円",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iVXV5bFV0ZjN0UGVVZG84OUh5ZmFHbGMyelExMEZCVGJSUXFTM0xmeHRramtJeU5aUy1BcS1YUjZDZ0dZcXpZeUhTOWxoWGtjSmptZ1FjaHlmaFdaWDNVZ1ROcnJuVDZrX005WTJn?oc=5",
+      "pubDate": "2026-12-20T17:01:00.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "熊本地震の住宅・インフラ被害1.1兆円  日経クロステック",
+      "category": "infra"
+    },
+    {
       "title": "熊本 宇城 地震で被災した施設でクリスマスイベント",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rcTZET0MtXzVkSlk4ajRETC1MX1VxQTJtWjQ3eFhQaTMzZ3JJZ1VyT0p0TnNVRXFmc1ljLU5WNUI2dEpKOVVhX29tRzlNemlNTlY5R3Z3SUp4ajN1QmRJ?oc=5",
       "pubDate": "2026-12-20T12:02:00.000Z",
@@ -731,7 +740,7 @@
     },
     {
       "title": "総額50億円!鶴屋百貨店で｢黄金展｣始まる 熊本地震からの復興を支援できる商品も (ＫＫＴ熊本県民テレビ)",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOal9RRFJtYUh2VnJRUnBhWmUwc3dIWlFxMWdoazY5ckFHTVluRm90R2RMY2d4eGRzeDJkLXpPMTVHcjVraklQelF4bFpqcTVrMVN6VC04a0J4cW9ydDJMQmN2NThXV3gxYk4yNUZWQl91TEJIMW1TRGtzdzZvdnVPUEtWd2FTSmRpT2E4eHZ3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRU9SMWlqNFZOV3pzMUROR0x2dVdyMURDVlZRU3doblNJaUNBdUZORWFBVHJuS05CTlVUWjFJZTlXZE1yTVdXN3piak9zMWlnWnZZXy1xV0d1R2dvMUNHVXdGdXZnb0o5dlBBc2s4LW9ac2huY2FCd0lNNDAzYlR6Q2c3ZTVJdGR5enRvRjhR?oc=5",
       "pubDate": "2026-12-18T10:46:00.000Z",
       "sourceName": "KKT熊本県民テレビ",
       "type": "local",
@@ -830,7 +839,7 @@
     },
     {
       "title": "【直撃取材】防災庁が災害時の避難所｢TKBB48｣方針 地震を経験した県と熊本市のトップは (ＫＫＴ熊本県民テレビ)",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHdqTnMyN3YwMjBCNXZMbjk4MHl2VVRoWGxtUDJCcV84YVlEc1hNcHdNYmdoUTNFQXNZRFdTUWY0c2JDNFFfMzlvd1JRbW5fR3Y5V25yNVJ6VXRjSi1OYVViZlEyOVJtUExjVVk0YjJ1WVN5TG12ZGM2MDRURVZkU25qc1hrOVVycFUwVE53?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSEdJdTc5U1pyalNqa2dkdDB6TXBJS1ZSMDNHcGg5MTZuM21FYkc5cGZsQlBhazJjRUNUSnpEbVI4UHBXU0tPZFBKVldiYmkwRTQ1d3cwYUtHb3pFN0dVcTVGZDRMQ3N6dGtUOG85cDBWTkZnQlBuNWFpQWJCaE5WSzZYQTJKbmRDOHNidGpR?oc=5",
       "pubDate": "2026-12-18T10:16:00.000Z",
       "sourceName": "KKT熊本県民テレビ",
       "type": "local",
@@ -890,18 +899,9 @@
       "type": "local",
       "description": "首相、熊本地震の復興激励 ＪＡ幹部らに「頑張って」  河北新報オンライン",
       "category": "disaster"
-    },
-    {
-      "title": "令和8年熊本地震の復旧対応等に貢献いただいた企業・団体に対して感謝状を授与しました",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRQUxLZ013Q2F1aEhiUjdxT2toM1dKZDZMMl9WaUJBd2Z4SWpGWWp6UFlvUUs3c21FTWcwWjhMWGxidk5pM1BXV19zYkNtNU1ZSmxwTGt4LVkxYWVFN0dzMFA1QQ?oc=5",
-      "pubDate": "2026-12-18T09:19:56.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "令和8年熊本地震の復旧対応等に貢献いただいた企業・団体に対して感謝状を授与しました  経済産業省",
-      "category": "infra"
     }
   ],
-  "lastSuccess": "2026-12-20T15:52:23.668Z",
-  "lastAttempt": "2026-12-20T15:52:23.668Z",
+  "lastSuccess": "2026-12-20T19:48:39.897Z",
+  "lastAttempt": "2026-12-20T19:48:39.897Z",
   "fetchOk": true
 }
