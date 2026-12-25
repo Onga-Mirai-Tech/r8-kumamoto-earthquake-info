@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "title": "にぎわい再生に打撃 八代市中心部 アーケード修理も課題【連載「なりわいの灯火」】④＜2026年熊本地震・守る備える",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HeUNaYUFnTWMwTlRMOWloSUdJbm9MN3RYRmpUQmNOZk9RZTVrT2NTY2Z3aEZpeWZGemVkX2xWMk02T0pURWQyZjNIcXo4Nnc?oc=5",
+      "pubDate": "2026-12-25T20:00:54.000Z",
+      "sourceName": "熊本日日新聞",
+      "type": "local",
+      "description": "にぎわい再生に打撃 八代市中心部 アーケード修理も課題【連載「なりわいの灯火」】④＜2026年熊本地震・守る備える  熊本日日新聞社",
+      "category": "disaster"
+    },
+    {
+      "title": "能登観光の再生加速 コンテンツ造成やＳＮＳ情報発信 熊本も加え予算３倍１５億円計上 ２０２７政府予算案",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qN1ZQSDVvRm1CMEJweGRBQ28yRGZ4QW9CdmdOWkNTOUVZZmhCcnUycHZPampHc0J5dGpKU2E1SE1GbUdMaVdjWC1yY2hTZExITGtZczhXSQ?oc=5",
+      "pubDate": "2026-12-25T20:00:00.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "能登観光の再生加速 コンテンツ造成やＳＮＳ情報発信 熊本も加え予算３倍１５億円計上 ２０２７政府予算案  北國新聞",
+      "category": "other"
+    },
+    {
+      "title": "「緊急地震速報」の音、心に残る ネット投票結果、１０月には誤報（共同通信）",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYR1haR1pyeVk4aEVvN0NKdFQ0eVNZY3kzMF9vNDlLS1VjUzlRLVBPbVhnLWZSQTk2NHdtc0xfNkVmZTNkbzBUTWY2QzJtc0E?oc=5",
+      "pubDate": "2026-12-25T18:53:00.000Z",
+      "sourceName": "熊本日日新聞",
+      "type": "local",
+      "description": "「緊急地震速報」の音、心に残る ネット投票結果、１０月には誤報（共同通信）  熊本日日新聞社",
+      "category": "disaster"
+    },
+    {
+      "title": "後発地震、呼びかけが終了 引き続き「日頃の備えを」（共同通信）",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vSmg0TlhtWWtQSlZXY0xWbk9LOEpSLTR4R082VDFuQzFuQ1BJXzBTNU5sUHNiVEptTnNlY1lKT2RRMjUxc2FoWjRqaVdmeXc?oc=5",
+      "pubDate": "2026-12-25T13:12:00.000Z",
+      "sourceName": "熊本日日新聞",
+      "type": "local",
+      "description": "後発地震、呼びかけが終了 引き続き「日頃の備えを」（共同通信）  熊本日日新聞社",
+      "category": "disaster"
+    },
+    {
+      "title": "【速報】人吉市で震度3（熊本日日新聞）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NOW4weU8zX2d6T201bEVhM3Fic1JlV0FweWw2SFAwY0NFemlYZ2N6UTZ1bnVsV3QxNjZPb1EwQ1AtX2JreXViYWxHOEZSaU1zU2R0Z29HWDZicmtqbktPcVRiQXRKOWdiS0JydFFLRlRLdnQ3YU1tSlh5dXpiUTQ?oc=5",
+      "pubDate": "2026-12-25T12:59:22.000Z",
+      "sourceName": "熊本日日新聞",
+      "type": "local",
+      "description": "【速報】人吉市で震度3（熊本日日新聞）  Yahoo!ニュース",
+      "category": "disaster"
+    },
+    {
       "title": "熊本県で震度3の地震…宮崎や鹿児島でも揺れ観測 各市町の震度一覧、12月25日21時49分発生",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91eEVDS1pwMnJtWGdIVU1GNDcxemxRWHkyT2VuVG82TURVWVpBclZLR3doQlRWZTdFUDRzLVY5SzhVQUthaHVCWGxMbw?oc=5",
       "pubDate": "2026-12-25T12:55:00.000Z",
@@ -29,11 +74,11 @@
     },
     {
       "title": "【地震】熊本県内で震度3 熊本県球磨地方を震源とする最大震度3の地震が発生 津波の心配なし",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzVGV3VUhKWnA5X1JEdGJZWGVGWlpneV9DQU5OdHBqMDdvcjZQSTVhUG1GZzZBTS1Jb1l1dkhLbl9DZDN5bUVfVjhmeHgwUWpRZXZ3Mm85UEtZVlJSRjExZlo5ME5NOGhvNUxRd09veTXSAXZBVV95cUxPekt2Qk5rMHBmQVp3S1BBeE9wT3I4R1ZTOWlBRUs0cC1vZ0lpdWIyRG5hRDEzMlFTZnJtUE52NVNxUlh3MGtDZGdtajFJTnVSQjVKUE0xRFlVYXVxZ2dCRzc5UDFYeDFPSktlUUdkdGZDTk5ydGdR?oc=5",
-      "pubDate": "2026-12-25T12:53:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jQmJPaHdhcFRIRXdZT1RYOFR1RmVRNUY5Z0pOS09PeE8wSXRFUjlfZk94QUJRb09GRHM4LVI1QnVQcFotak5uVzEwXzdRaklxQkdzMWpB?oc=5",
+      "pubDate": "2026-12-25T12:52:00.000Z",
       "sourceName": "地元メディア",
       "type": "local",
-      "description": "【地震】熊本県内で震度3 熊本県球磨地方を震源とする最大震度3の地震が発生 津波の心配なし  ｄメニューニュース",
+      "description": "【地震】熊本県内で震度3 熊本県球磨地方を震源とする最大震度3の地震が発生 津波の心配なし  KAB 熊本朝日放送",
       "category": "disaster"
     },
     {
@@ -100,6 +145,15 @@
       "category": "disaster"
     },
     {
+      "title": "[TKUニュース 26.12.25 12:00 ] 被災した文化財を守り後世へ 熊本地震被災文化財復興支援委員会が発足",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QWWhfOXRWVi15eEVoaGtmQ25aOEk5RDFxb0NOYTZ1djMtQkU5UTFSa1BSd1JoM3hwWlVzN0VHUEdKQ3gxdFJqaXJQaGJOWTJnLVdWVFdsTGE5cjZyQzV1ODZ5OA?oc=5",
+      "pubDate": "2026-12-25T10:47:35.000Z",
+      "sourceName": "TKUテレビ熊本",
+      "type": "local",
+      "description": "[TKUニュース 26.12.25 12:00 ] 被災した文化財を守り後世へ 熊本地震被災文化財復興支援委員会が発足  TKU テレビ熊本",
+      "category": "life"
+    },
+    {
       "title": "被災した文化財を守り後世へ 熊本地震被災文化財復興支援委員会が発足（TKUテレビ熊本）",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NRUhVNEpySUg2VGQxQVhYSkVnMWJkRTJxb2c5UFhkVzVWQ0dISlhwX3YzS0F1RnBhOV91TS1RMnRQLWM1cGhVZlBEMndDWXhiSE1LQlQ0cnc0WDVtNjlCa0VVclVKMHJWSjVLdDNsdXYta0JiT08tTWlGZFVZbUE?oc=5",
       "pubDate": "2026-12-25T10:47:01.000Z",
@@ -118,6 +172,15 @@
       "category": "disaster"
     },
     {
+      "title": "熊本地震の被災地「復興が進まない」商店街で再起をかけたクリスマス（テレQ（TVQ九州放送））",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JR0o0bkNZMkpXMnQyWUszbUVHcHNCaXRyOWFWZ2g2ekRQTFBCNTZQZFZrOFhoUU5NelVua2g4T0lEejJRM3NXT1R5ajlLUnRZZWNpMXRuSTZqR1VvNE5ZbDhtVE85QXNRWGJLNzZDQmQ1UUNrUm5SQ2p6TkJVa0U?oc=5",
+      "pubDate": "2026-12-25T10:30:02.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "熊本地震の被災地「復興が進まない」商店街で再起をかけたクリスマス（テレQ（TVQ九州放送））  Yahoo!ニュース",
+      "category": "disaster"
+    },
+    {
       "title": "「感極まる思い…」熊本で製造のビール 7月の地震後初めて出荷（ＫＫＴ熊本県民テレビ）",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRMzVReVNvN0NpVXdWYy1mcjVfVXFqZDB3TmZsVnBJblAwMFZfaDFnYngwZ0w5N1B6N0l0UkNQVW5YZUQxd1BOM3hXTFgxZi1rUkhJM3J4UjNBWFpVN0VoZG9hcEh3UkVSRGgtdzQ2SUZndTIwemZKclBQaDJMWDg?oc=5",
       "pubDate": "2026-12-25T10:25:01.000Z",
@@ -127,12 +190,12 @@
       "category": "disaster"
     },
     {
-      "title": "新たに90代女性を地震災害関連死と認定 関連死の「可能性」含め14人 熊本地震犠牲者は50人",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95bGV0dm5EbUx4Q0xCbk5jMm1aY3d5ZHc5c2hsSXU5Wlp4VzdFOE0wbWlFWWprUGs5OVJ5SjhxdGktMDZIalZPWVZUcUs5WkFPQjkzNGt5MUVsTm9OZXhheWJ3QnVUeUVl0gFuQVVfeXFMTl9FWkZJVmx3RWVYYTNXVVY5QUIzNkFyTzRpaUhNUDhaMUdyUV8wenVkZWtLWWl5TGpfSXBsNENOOFlFQm9EX08yMkpETDBEWW8tTU0xcnBiOHVCUTRhcDNKSWV2OGRrS29hR1ZTaEE?oc=5",
-      "pubDate": "2026-12-25T10:20:01.000Z",
-      "sourceName": "地元メディア",
+      "title": "「感極まる思い…」熊本で製造のビール 7月の地震後初めて出荷 (ＫＫＴ熊本県民テレビ)",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeE15ZkYwbDh0VmJLNjhLNGNMTWJmVGt6bzZoQnhFaThzM1dUN1dHVjFQNS1hNE8xLUI3cDc2czRGTHRIZTlLVC1oeUROS1FzaG9kejhDQWdCZVE4S05oSXRod09qX2lWRHlyRkFGbk5yRzRPU3htN1BnWVlsWnNWVmFDcFRVYkRCSFd1Y2Z3?oc=5",
+      "pubDate": "2026-12-25T10:25:01.000Z",
+      "sourceName": "KKT熊本県民テレビ",
       "type": "local",
-      "description": "新たに90代女性を地震災害関連死と認定 関連死の「可能性」含め14人 熊本地震犠牲者は50人  Infoseek",
+      "description": "「感極まる思い…」熊本で製造のビール 7月の地震後初めて出荷 (ＫＫＴ熊本県民テレビ)  Yahoo!ニュース",
       "category": "disaster"
     },
     {
@@ -142,6 +205,24 @@
       "sourceName": "KKT熊本県民テレビ",
       "type": "local",
       "description": "新たに90代女性を地震災害関連死と認定 関連死の「可能性」含め14人 熊本地震犠牲者は50人（ＫＫＴ熊本県民テレビ）  Yahoo!ニュース",
+      "category": "disaster"
+    },
+    {
+      "title": "新たに90代女性を地震災害関連死と認定 関連死の「可能性」含め14人 熊本地震犠牲者は50人 (ＫＫＴ熊本県民テレビ)",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1dxWXBidGRSS2RUSUNKUTZhTURidmhJZlNhaE9uRnNWVEw5c3owOGwyNnRYTzBSRm40YWJXMjZpdXFYSTNXNWlUR0RJcWxCRTZLZWVSYmJacGtLb2NpS3ZYMnZGUVM4cU9CTWo3cE5Dc0NqN3pwYll0Y215R293d0hCV2ZuU1VZOWFnQkN3?oc=5",
+      "pubDate": "2026-12-25T10:20:01.000Z",
+      "sourceName": "KKT熊本県民テレビ",
+      "type": "local",
+      "description": "新たに90代女性を地震災害関連死と認定 関連死の「可能性」含め14人 熊本地震犠牲者は50人 (ＫＫＴ熊本県民テレビ)  Yahoo!ニュース",
+      "category": "disaster"
+    },
+    {
+      "title": "新たに90代女性を地震災害関連死と認定 関連死の「可能性」含め14人 熊本地震犠牲者は50人",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95bGV0dm5EbUx4Q0xCbk5jMm1aY3d5ZHc5c2hsSXU5Wlp4VzdFOE0wbWlFWWprUGs5OVJ5SjhxdGktMDZIalZPWVZUcUs5WkFPQjkzNGt5MUVsTm9OZXhheWJ3QnVUeUVl0gFuQVVfeXFMTl9FWkZJVmx3RWVYYTNXVVY5QUIzNkFyTzRpaUhNUDhaMUdyUV8wenVkZWtLWWl5TGpfSXBsNENOOFlFQm9EX08yMkpETDBEWW8tTU0xcnBiOHVCUTRhcDNKSWV2OGRrS29hR1ZTaEE?oc=5",
+      "pubDate": "2026-12-25T10:20:01.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "新たに90代女性を地震災害関連死と認定 関連死の「可能性」含め14人 熊本地震犠牲者は50人  Infoseek",
       "category": "disaster"
     },
     {
@@ -160,6 +241,15 @@
       "sourceName": "地元メディア",
       "type": "local",
       "description": "熊本地震で被災 サントリー九州熊本工場が出荷を再開  FNNプライムオンライン",
+      "category": "disaster"
+    },
+    {
+      "title": "＜ハンドU15ジュニアセレクト杯女子＞「ハンドに救われた」 地震で被災…選手ら目標に集中",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OVDRzeW04ekJHYVpSY0NYSkV4NnhvN2RZS0pwMmpDN29RbEVHWXRNWXo3Z0t5UzZqY0psZWNURnJncDFWRVpJdWg4akdCUVE?oc=5",
+      "pubDate": "2026-12-25T09:49:22.000Z",
+      "sourceName": "熊本日日新聞",
+      "type": "local",
+      "description": "＜ハンドU15ジュニアセレクト杯女子＞「ハンドに救われた」 地震で被災…選手ら目標に集中  熊本日日新聞社",
       "category": "disaster"
     },
     {
@@ -343,21 +433,21 @@
       "category": "disaster"
     },
     {
+      "title": "熊本地震の関連死１人追加認定、死者５０人に",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OTUZRb0hmMXdxcUlNVDdTUGpyNU9lQXB3UXIydGFiWnhWMXREalFidDJFV0JCWjVKZ2VZTTNyYktYbFF0cFhzTEFNTUxOd05PdTFIMFBlUEM4ZGM?oc=5",
+      "pubDate": "2026-12-25T07:27:07.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "熊本地震の関連死１人追加認定、死者５０人に  下野新聞社",
+      "category": "disaster"
+    },
+    {
       "title": "【速報】熊本地震の関連死1人追加認定、死者50人に",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ONTNKNDFYaGM3R3RIaGZubG9IeHItRVFMZW51QWRCVVlOTXFvNTlkV0QzZGwxOVdUMlowdTJ0X0pIemNGZkhYdGF0Yw?oc=5",
       "pubDate": "2026-12-25T07:27:07.000Z",
       "sourceName": "地元メディア",
       "type": "local",
       "description": "【速報】熊本地震の関連死1人追加認定、死者50人に  47NEWS",
-      "category": "disaster"
-    },
-    {
-      "title": "熊本地震の関連死１人追加認定、死者５０人に",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CZjdqUHhOT2VpTkNhMkxpOHU4UlZBeU05X2FaM05naV95Y3ZJT3dsaW96ZUxaUTdMTUw0dF9SLVV1M3Y0bF9wTUxkWEFoTUs1MFB3NkxmU0c?oc=5",
-      "pubDate": "2026-12-25T07:27:07.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "熊本地震の関連死１人追加認定、死者５０人に  京都新聞デジタル",
       "category": "disaster"
     },
     {
@@ -371,7 +461,7 @@
     },
     {
       "title": "サントリー九州熊本工場が出荷再開 熊本地震から約5か月 完全生産再開は2027年3月ごろ",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pZmdPY1RCTld2UDkxMFE2akNjeDdtYXYzYzdqYmw1Y2ZBMEFhdmZ4S2MzLUVzODF4bU1vV1drWGdpWVNzWWpWZE1XWEdhZjFHQzMxWnZYUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NV1Vlc2ZjVGNTTGJlSm1pd29pWmJNVDdOQW44eU83d25teElGanpQdEN4NktqN1dZRzFWdk5FaGxTU1kycmZpR3VMYURWVEhkZnBlSUtLdlJzZw?oc=5",
       "pubDate": "2026-12-25T06:56:00.000Z",
       "sourceName": "地元メディア",
       "type": "local",
@@ -471,7 +561,7 @@
     {
       "title": "伝える意味 自問の１０００キロ 熊本地震現地取材～２２－２１２１この１年（３）",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vWjFWZVJtZW8xLXpmWVZBZXZRcEV5NWNPdW1Kc3JDSzBXNDAzdFFKNk5WX2djLVZqanlxNzhvanlDUnJLMXBpS1FkVGtxYkJIR19QM1BZNmkzZlQxNFhNam1JZHFaQQ?oc=5",
-      "pubDate": "2026-12-25T05:01:12.000Z",
+      "pubDate": "2026-12-25T05:00:00.000Z",
       "sourceName": "地元メディア",
       "type": "local",
       "description": "伝える意味 自問の１０００キロ 熊本地震現地取材～２２－２１２１この１年（３）  十勝毎日新聞",
@@ -809,99 +899,9 @@
       "type": "local",
       "description": "熊本地震直後、入院患者約1600人が転退院 停電などで診療困難  毎日新聞",
       "category": "infra"
-    },
-    {
-      "title": "熊本 地震で唯一の診療所が閉院 命と健康を守るには",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04dzNHem9ESndXaE5LcnRrNjFSelFwNV92ek9MWWxxTFpDZG1mSkVYNWF6NnJRME81OV9ES2tCbUg3WlJRYVM2VkVOX3NCUG5SY0pSQzI2ZjVINjAzWTBV?oc=5",
-      "pubDate": "2026-12-24T12:06:17.000Z",
-      "sourceName": "NHK",
-      "type": "local",
-      "description": "熊本 地震で唯一の診療所が閉院 命と健康を守るには  NHKニュース",
-      "category": "disaster"
-    },
-    {
-      "title": "熊本地震 被災学校の復旧を支援 応援派遣職員は",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrcXphTktLRWx2R1VzdE9Jd3I1dENYbjN2WndPeFFCSk41TVhIN2F0YjhDTFZQZHlKUWV5NkRqUWx3MTBXeGJYQXU5cHBXcjFtdkJsUW1lRHRpYzNicy1z?oc=5",
-      "pubDate": "2026-12-24T11:35:23.000Z",
-      "sourceName": "NHK",
-      "type": "local",
-      "description": "熊本地震 被災学校の復旧を支援 応援派遣職員は  NHKニュース",
-      "category": "infra"
-    },
-    {
-      "title": "熊本地震の被災者が避難所の集約で引っ越し 宇城",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJenZOQ0c0a0d3R3dVaTFFeU82Q0cwWmwxX0gzTEEyQTFrNUhsY0xJRjdyQ2k5dHl6eFJ4WGhMRGZnTkZkdWpHdC1jVmxJc25sRHJfTlM0dVJSQUkyMGJz?oc=5",
-      "pubDate": "2026-12-24T11:27:00.000Z",
-      "sourceName": "NHK",
-      "type": "local",
-      "description": "熊本地震の被災者が避難所の集約で引っ越し 宇城  NHKニュース",
-      "category": "life"
-    },
-    {
-      "title": "宇城産小麦のパンと義援金を贈る サンマルクＨＤ、宇城市に＜2026年熊本地震＞",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfV1c0VWZWR1RTNGdsZklIVnk1cDZrbXJlVFRCSVZmR2xUcktZaUkwR1h1YzFTbjRRaDAxT2ZMQXBEU0NVdUxQOEswRURvTUE?oc=5",
-      "pubDate": "2026-12-24T11:10:35.000Z",
-      "sourceName": "熊本日日新聞",
-      "type": "local",
-      "description": "宇城産小麦のパンと義援金を贈る サンマルクＨＤ、宇城市に＜2026年熊本地震＞  熊本日日新聞社",
-      "category": "disaster"
-    },
-    {
-      "title": "熊本地震で被災した八代の「松浜軒」を支える募金創設と復興支援イベントの開催",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BdHBNcUNjTWtIV0VVdnpKOXlDRWF3X25LSmUyMVAxeHlZYXVBRXNsQm9STlBpSW1ZWDJmVm9uelAzU3o5U2d6ZGpibzBWY202N193?oc=5",
-      "pubDate": "2026-12-24T11:01:16.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "熊本地震で被災した八代の「松浜軒」を支える募金創設と復興支援イベントの開催  CAMPFIRE (キャンプファイヤー)",
-      "category": "life"
-    },
-    {
-      "title": "[TKUニュース 26.12.24 18:30 ] 熊本市で初めて ７月熊本地震の災害関連死３人認定 死者は４９人に【熊本】",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VSlpfLWduMzFoMWRHQzdwUDY1c2hsUU5LWEwzcV9hQmNZSWwxUWVPMkJ4eFY2aUJPNzN0UXgxb1FUdlpqS0hueXo4Qlg4T0RyRWhxZlBHVGZ3OTZsOG9WMWttOA?oc=5",
-      "pubDate": "2026-12-24T10:49:49.000Z",
-      "sourceName": "TKUテレビ熊本",
-      "type": "local",
-      "description": "[TKUニュース 26.12.24 18:30 ] 熊本市で初めて ７月熊本地震の災害関連死３人認定 死者は４９人に【熊本】  TKU テレビ熊本",
-      "category": "disaster"
-    },
-    {
-      "title": "第7次総合計画策定へ 宇土市 震災復興計画を最重要課題に＜2026年熊本地震＞",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50bU5ub0FYc2x4SThWNE9ydXFsNG5meEk0Y1JKUXlJVXp0Nks5WVFMS25ocXRrRlYtYlEwSDZ4X0Z1Ny1FNGx1eWV6aVhROUE?oc=5",
-      "pubDate": "2026-12-24T10:43:18.000Z",
-      "sourceName": "熊本日日新聞",
-      "type": "local",
-      "description": "第7次総合計画策定へ 宇土市 震災復興計画を最重要課題に＜2026年熊本地震＞  熊本日日新聞社",
-      "category": "disaster"
-    },
-    {
-      "title": "[TKUニュース 26.12.24 19:00 ] ７月熊本地震を乗り越え 八代郡氷川町の小学校で終業式【熊本】",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jZmNmcTlpdVBtV2xOMHN5d2dfTExDRkhvMW52amdHRVdCNDduWXZyaFJUa2d6UHRIWWM1aUdUUGxqZWJmSk5PVFFhOUx3LS0yNnVwb0ljcmhNblJOaW1NTGNXdw?oc=5",
-      "pubDate": "2026-12-24T10:34:14.000Z",
-      "sourceName": "TKUテレビ熊本",
-      "type": "local",
-      "description": "[TKUニュース 26.12.24 19:00 ] ７月熊本地震を乗り越え 八代郡氷川町の小学校で終業式【熊本】  TKU テレビ熊本",
-      "category": "disaster"
-    },
-    {
-      "title": "イオンモール熊本爆発事故 イオンが明らかにした再発防止策とは？（ＫＫＴ熊本県民テレビ）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBETFdBZ0pLVkVhV0tSekJzMGJFaE1NU3gzaVpDcmNmUVdqVm16YWh6X2xzZW9GN3Z1cF9pcGlfRWdfekQxcTlacThraGdoVC02cURTU1lLZ1ZmbzdncTRWSGJMc3JUVWY5YzhzTklURHZrX2dsUmdzd1NsamVia0U?oc=5",
-      "pubDate": "2026-12-24T10:30:01.000Z",
-      "sourceName": "KKT熊本県民テレビ",
-      "type": "local",
-      "description": "イオンモール熊本爆発事故 イオンが明らかにした再発防止策とは？（ＫＫＴ熊本県民テレビ）  Yahoo!ニュース",
-      "category": "other"
-    },
-    {
-      "title": "イオンモール熊本爆発事故 イオンが明らかにした再発防止策とは？（2026年12月24日掲載）｜KKT NEWS NNN",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMUdQNEVKRkJYX2c5SGpPajJ2NjhfWngwMHhXWnQwWlZ6V2hPTTZ1TUdlRU1mS055UjNaNlp5NTdSNWQ1ZWFlb0xaWVQxTnhjVkE0VW84eFJuUXQyYm43cUhnMlZid0xoUHBHSks3N3JuWXJrQk4yeUY5c2JtVWZHa2QyNEVsMWM?oc=5",
-      "pubDate": "2026-12-24T10:30:01.000Z",
-      "sourceName": "KKT熊本県民テレビ",
-      "type": "local",
-      "description": "イオンモール熊本爆発事故 イオンが明らかにした再発防止策とは？（2026年12月24日掲載）｜KKT NEWS NNN  日テレNEWS NNN",
-      "category": "other"
     }
   ],
-  "lastSuccess": "2026-12-25T14:39:36.879Z",
-  "lastAttempt": "2026-12-25T14:39:36.879Z",
+  "lastSuccess": "2026-12-25T20:10:49.549Z",
+  "lastAttempt": "2026-12-25T20:10:49.549Z",
   "fetchOk": true
 }
