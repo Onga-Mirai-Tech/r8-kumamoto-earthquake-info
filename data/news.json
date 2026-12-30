@@ -1,12 +1,75 @@
 {
   "items": [
     {
-      "title": "【地震】熊本県内で震度2 熊本県天草・芦北地方を震源とする最大震度2の地震が発生 津波の心配なし",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBESzB4YkxuS2Z5UFVINngwRXZtVHZkS0dFMy1zWUtmNGV3ZThwbGdKOWFSWXBhOVJCUUh0VU9yMndQQ0tMZjJDRWxZUzlDX2k4aTMzUTFB?oc=5",
-      "pubDate": "2026-12-29T16:36:27.000Z",
+      "title": "熊本地震5カ月 文化財復旧へ 経済界集結 寄付もとに所有者の負担軽減 県内外有志ら 「復興支援委」発足 ／熊本",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ITnBkOGUxVVRmRHZVSVpib01vM0lBai05QmtUTVU0dG1pSlpvRVQyUy1FOGtrOWNITExHWXg4YThxUlVqOGJGLTdPWFl6UHJJSlNzX1ZiLUhXT0pvSHo4cFZfNFQtdnpx?oc=5",
+      "pubDate": "2026-12-30T00:11:54.000Z",
       "sourceName": "地元メディア",
       "type": "local",
-      "description": "【地震】熊本県内で震度2 熊本県天草・芦北地方を震源とする最大震度2の地震が発生 津波の心配なし  KAB 熊本朝日放送",
+      "description": "熊本地震5カ月 文化財復旧へ 経済界集結 寄付もとに所有者の負担軽減 県内外有志ら 「復興支援委」発足 ／熊本  毎日新聞",
+      "category": "infra"
+    },
+    {
+      "title": "熊本地震5カ月 新年準備に大掃除 八代の避難所 学生ボランティアら支援 ／熊本",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CRGRrZ2VjYlNTNjhFNGFudlRGMzItbjB4LW5LT05SNlM5NXZsNG5Za0xMM2ZFV0xQMU8xRGEwQjFDSGJ5SEdWUElOZFRDcktMdmE2RkZQQ2RPNUl5YjhYRTl2QkJ2eTVK?oc=5",
+      "pubDate": "2026-12-30T00:11:10.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "熊本地震5カ月 新年準備に大掃除 八代の避難所 学生ボランティアら支援 ／熊本  毎日新聞",
+      "category": "life"
+    },
+    {
+      "title": "【2026ながさき回顧】「自然災害の教訓」熊本地震や豪雨被害 雲仙・普賢岳の記憶を次世代へ《長崎》（長崎国際テレビ）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ENjlDb05OcFZwVFpuYkc3WUdPeXVqVVF1ZXlycS1XbUk5a3oxemV2NTJuQTk4RTdfX1AyNG9vOUs3UjNZWHhJZmdMaWpyUzUxNUdwRFlveWZpdHNISHhMV3MxYkIzSVdsU3dPYVhVdlhXOTk0RTBLSWhZNXVfYTg?oc=5",
+      "pubDate": "2026-12-30T00:00:00.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "【2026ながさき回顧】「自然災害の教訓」熊本地震や豪雨被害 雲仙・普賢岳の記憶を次世代へ《長崎》（長崎国際テレビ）  Yahoo!ニュース",
+      "category": "disaster"
+    },
+    {
+      "title": "熊本地震で逃げた柴犬に「胸が熱くなりました」 「超過保護モード全開www」の13歳も……柴犬の絆3選",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00amhKTXBPdUF0Wk5YWG5XUzlqNFRCa1EwbHZvaTFMYjhsQ0ZVVnpEbTA1T1ViQjVzWTU3ak1UMUMzektiejUwc3ItU25zY2xiNVdkRG45U21wbW12bG44?oc=5",
+      "pubDate": "2026-12-29T21:53:07.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "熊本地震で逃げた柴犬に「胸が熱くなりました」 「超過保護モード全開www」の13歳も……柴犬の絆3選  千葉テレビ放送株式会社",
+      "category": "disaster"
+    },
+    {
+      "title": "熊本地震で逃げた柴犬に「胸が熱くなりました」　「超過保護モード全開www」の13歳も……柴犬の絆3選",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DUU0xa2hXUGRUN2tqUUt0aXlzS1NtblVreUxqMjJ6TUdOSlFzWFJReWQ1VGtSLU5oX0RuTDlaVnRIM3BFZlRzRUU3TUx5dkhZeU5leHFvTGk5Z2g2MVZfN0FrOWtmc0NPRm9sd2hEQVMxb3ZLQ01B0gF8QVVfeXFMTXBBa3lQc25rWkhrUzJ0cWR1VXVFQXJVcE1qSHN4XzVnUVRrUGFwVkNhMjF3Z1VlaFFXYmZFWHB3ZC0yckpQM0JBTUpiWnFPdWlpZnkzVDhUcFJZMzByOTJlenNmMV9SU19fN3dBVHc1bjF1djloeTg0Y3EtWg?oc=5",
+      "pubDate": "2026-12-29T21:51:56.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "熊本地震で逃げた柴犬に「胸が熱くなりました」　「超過保護モード全開www」の13歳も……柴犬の絆3選  ｄメニューニュース",
+      "category": "disaster"
+    },
+    {
+      "title": "＜2026年熊本地震＞イオン事故調、人的被害の原因解明へ 独自聞き取り、再発防止策も",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAydnhWTThWQkNQT3dFMUlXWTQ4MWFYNUhvUFh4VVJCZjBnZG9TaUNsd0s3b0RmRGU1TmFGNTZDQ0NiRUZ3aTAtMzRNLUFwM1E?oc=5",
+      "pubDate": "2026-12-29T20:48:14.000Z",
+      "sourceName": "熊本日日新聞",
+      "type": "local",
+      "description": "＜2026年熊本地震＞イオン事故調、人的被害の原因解明へ 独自聞き取り、再発防止策も  熊本日日新聞社",
+      "category": "disaster"
+    },
+    {
+      "title": "令和８年熊本地震義援金／民報教育福祉事業団（２８日） ▼伊達市の伊達小６年阿部成和さんが３千円",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WbzlzRnNjMUhmRjdDdUI2NnZkWjNkZFllQWk4VzNwVGNBa0laX3VyRkNlOVBRQWRrUXZ2aHF1UGZDTkp3d0NQWmE4OXkwdzQ?oc=5",
+      "pubDate": "2026-12-29T20:13:00.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "令和８年熊本地震義援金／民報教育福祉事業団（２８日） ▼伊達市の伊達小６年阿部成和さんが３千円  福島民報デジタル",
+      "category": "disaster"
+    },
+    {
+      "title": "（２０２６年熊本地震）除夜、再興への鐘 本堂全壊…現れた助っ人 埋もれた鐘救い、仮設",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByVnRnSE56Zzl4eWo0ZDh0dmF5LUNWc29WSUtDc0ZWNE5YZXphSXRmcFNpc2JiTkc3YV85S1ZjZkxJYU1ZSmZzYjJEb0NwX2laSGEzb25sWFkwa2Q5?oc=5",
+      "pubDate": "2026-12-29T20:00:00.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "（２０２６年熊本地震）除夜、再興への鐘 本堂全壊…現れた助っ人 埋もれた鐘救い、仮設  朝日新聞",
       "category": "disaster"
     },
     {
@@ -25,6 +88,15 @@
       "sourceName": "熊本日日新聞",
       "type": "local",
       "description": "【速報】水俣市で震度2  熊本日日新聞社",
+      "category": "disaster"
+    },
+    {
+      "title": "【地震】熊本県内で震度2 熊本県天草・芦北地方を震源とする最大震度2の地震が発生 津波の心配なし",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ucUh4Z1ZhVDhWQXZJLXZUSXlBMEVGb3hMTzcySWhGUlA4Z25iU19JejNJQjYyQTVOMFh4aE51VlRhaWdja1hZMUFTRVBUYWtOVUpvb2UyUGk5cXZZQWVkaVdtd2YtWjU2WGpPbzk2a3QtWW8xNTRIUm5qTjVwSDg?oc=5",
+      "pubDate": "2026-12-29T15:56:00.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "【地震】熊本県内で震度2 熊本県天草・芦北地方を震源とする最大震度2の地震が発生 津波の心配なし  Yahoo!ニュース",
       "category": "disaster"
     },
     {
@@ -827,81 +899,9 @@
       "type": "local",
       "description": "汗かかないのに脱水症状？ 体を温めるポイントは？ 寒さの中の避難生活、ここに注意を！＜2026年熊本地震＞  Yahoo!ニュース",
       "category": "life"
-    },
-    {
-      "title": "2026年熊本地震＞思いきり遊べる場所に 毎月マルシェ開催 甲佐町の地域おこし協力隊（熊本日日新聞）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mS05Nb3Q1YXNOUTZWMjlQcU1CWHNiQ1dBMFdjWEhkVzdfR0g1eTJpNW1BTnVOQllGOVg3Y0pMbkhxWmx5UEhtalRZb3VVOGFablZfa3ljQ2UzRDNtOUVCSi0tdzRjeTkxU2hFSlpzTlFwMElabnRwZUN5R2lPQkE?oc=5",
-      "pubDate": "2026-12-28T05:35:22.000Z",
-      "sourceName": "熊本日日新聞",
-      "type": "local",
-      "description": "2026年熊本地震＞思いきり遊べる場所に 毎月マルシェ開催 甲佐町の地域おこし協力隊（熊本日日新聞）  Yahoo!ニュース",
-      "category": "disaster"
-    },
-    {
-      "title": "2026年熊本地震＞思いきり遊べる場所に 毎月マルシェ開催 甲佐町の地域おこし協力隊 (熊本日日新聞)",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmNUVkhueXBLaUpXR0pPNmhJdWt3b05IVWQ0NUR0QnVPQXZuT0I1bzZfRGs1Mm5EVHNVMzNCellBTmZYTU1xUWVhVEotMVY1X0tZaG04cmVlYUR2VXQyLVNDSjRPc1NKczV2Q0l2WWtQR2dkVGd2Y3FEbE52LXRlQ1o3by1xRHBtYl9lZDhR?oc=5",
-      "pubDate": "2026-12-28T05:35:22.000Z",
-      "sourceName": "熊本日日新聞",
-      "type": "local",
-      "description": "2026年熊本地震＞思いきり遊べる場所に 毎月マルシェ開催 甲佐町の地域おこし協力隊 (熊本日日新聞)  Yahoo!ニュース",
-      "category": "disaster"
-    },
-    {
-      "title": "【高校ラグビー】九州学院が逆転で13大会ぶり勝利 逆転トライのWTB田島風雅は熊本地震で断水を経験「絶対勝ちたいと思っていた」",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NUG1EQ09WeUQ4Rlk1MkF0b2s3bnJRVmtHZ0hMWUdQb1BNR0dHX3ppM0F4RGJoVm5Rc3YtN1Fic2ZreHBYeDZLcklkR1lfTnF0MW5JNldtOEhfeEN6ck9HSVpBWm8weElhOFlZWGNITXBkellzT3c?oc=5",
-      "pubDate": "2026-12-28T05:32:52.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "【高校ラグビー】九州学院が逆転で13大会ぶり勝利 逆転トライのWTB田島風雅は熊本地震で断水を経験「絶対勝ちたいと思っていた」  サンスポ",
-      "category": "infra"
-    },
-    {
-      "title": "「失業者」 解雇にがくぜん…「早く仕事を」 配置転換応じれず退職も【連載「なりわいの灯火」】①＜2026年熊本地震・守る備える＞",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnUVdFU05uSDRqSnVPQTlYcks2bFA4RXR1VGxoU0FNVS1wQ1FiOUdIMmdxWXRyajd3QjZLdGh6UmRiWk5vcjlDZkZWWENkcHI4cThJRWlLbTFURnQ3WXh2TFpMbmxTOE1EZzJ1dThSUDV6aEUwUnNqMFJnMzNVd1k?oc=5",
-      "pubDate": "2026-12-28T05:29:27.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "「失業者」 解雇にがくぜん…「早く仕事を」 配置転換応じれず退職も【連載「なりわいの灯火」】①＜2026年熊本地震・守る備える＞  Yahoo!ニュース",
-      "category": "disaster"
-    },
-    {
-      "title": "熊本地震5カ月、避難所になお586人 体育館等で新年へ、生活再建道半ば | スマートニュース",
-      "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOUElUNFdydDFOMzNrUUdTR3d3a3FJMnVfV08wVUptLWgwLWMzUVlaSmhUd0J4ZkVOU0drbnkyWjNxaXVncDhqOFk2dGFoVnNSd0ZaTHMta2JRa0dON1ljWmUyYWkyX1dhQ2FnUnpTQ3lwbDMzMXdRM19sX2NXYmZodHlCUkxZdXYwM3VEMUVFNDUySUotVzBLN2JlYV96bVpyMHlHTXJNb3FfSG5nRTRDdEV0WGc0bXVGX2tRU3l4ZjM2SDJwbml6Y3h1ZDNHZW5JdXZSR2JfZ0NidUFHVFN3eno1bEU3bHNXTndEWFdIWlh1UnBOZWdCaTZwZXpTNWNxU09idEZiWHZNQ2gtb09TMGR5S3NhbG51MFRGX3F0MUdOYWRBTWFfaDd5Z1NKUEtlMnRZdElLV2lqV01sam02X29TQnE1RlRQZnpyeER2XzJhNnhOQTh6YzZzcWFMZ3FiNVlNb01fcjU3NDlHOUIwdzgxMHpJaDUxRXYzcEdxVTVWdFpiWTdLNFpxaWdWLVVVa0p4MEZiYWd0Z3hpdHpkTFJUQU1rc0dCdEtTY0tsWEpYU0xKTm4zdlpRekRZZjNLZTBxVGNWN2xSOWhIMXFqQjZ3TXVoMDcwNkdtdg?oc=5",
-      "pubDate": "2026-12-28T05:26:00.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "熊本地震5カ月、避難所になお586人 体育館等で新年へ、生活再建道半ば | スマートニュース  SmartNews",
-      "category": "life"
-    },
-    {
-      "title": "熊本地震5か月 八代市の災害廃棄物受け入れ最終日 車が列",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55eXdwSVkzRVBiX29rLUNHR2lROXdMVVdMU1ZTR3h4ck1DZnlIMUtIWXc0djVGbV82RnNDLWd3UmlaRGRkandtTFBBWUJJQzNqcXAwclFMSm5MZEUwZkdZ?oc=5",
-      "pubDate": "2026-12-28T05:17:00.000Z",
-      "sourceName": "NHK",
-      "type": "local",
-      "description": "熊本地震5か月 八代市の災害廃棄物受け入れ最終日 車が列  NHKニュース",
-      "category": "disaster"
-    },
-    {
-      "title": "仕事納め、熊本地震の被災地・熊本県氷川町の職員は防災服姿のまま…町長「新年は避難生活を解消させる」",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lTGVoSW40aGVYc1N1WHpCR2JkZHUwOTN6VjVNbkkzcEM3TXVzYkpMMm84alhURjV4SE9mX0pyaXp4WGczbDRaWkRoRnBKS0JHUC1OSTc3Q200U0MwbDQ3MlRQbDd3LWFWQ1RHdXlIa1IwZw?oc=5",
-      "pubDate": "2026-12-28T05:04:00.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "仕事納め、熊本地震の被災地・熊本県氷川町の職員は防災服姿のまま…町長「新年は避難生活を解消させる」  読売新聞",
-      "category": "life"
-    },
-    {
-      "title": "赤い羽根共同募金や熊本地震への義援金を着服 広野町の社会福祉協議会の男性職員が懲戒解雇処分 福島",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSU55YXpVZ3NsUW9Qcm1FZ2IySFl0TE5reUFQamxXQkJXSVNMQkFVcWN3VWtoRTFpTFdvakVESnFraGt1eGc1ZmphYXlkWURMTjR5R2JqVm41RlE3N0FhOHJ2ejdIdzkxdG9GRUdrZVdYSmVTYU45UEFJeXp5amxCaUdnOVV3Y3M?oc=5",
-      "pubDate": "2026-12-28T04:41:02.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "赤い羽根共同募金や熊本地震への義援金を着服 広野町の社会福祉協議会の男性職員が懲戒解雇処分 福島  日テレNEWS NNN",
-      "category": "disaster"
     }
   ],
-  "lastSuccess": "2026-12-29T19:11:35.505Z",
-  "lastAttempt": "2026-12-29T19:11:35.505Z",
+  "lastSuccess": "2026-12-30T00:40:03.486Z",
+  "lastAttempt": "2026-12-30T00:40:03.486Z",
   "fetchOk": true
 }
