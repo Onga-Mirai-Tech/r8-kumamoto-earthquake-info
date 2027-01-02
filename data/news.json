@@ -1,21 +1,39 @@
 {
   "items": [
     {
+      "title": "【速報】八代市で震度1",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96UWpCQnVZY091UEJZQjRwWXhZaHlUc0xoOW9xWnREdVNfWlQyWXlMQXRiRUd6S3BUQW4wY29Fem9VeTZ5UlgzeUcwN09SOUk?oc=5",
+      "pubDate": "2027-01-02T00:16:56.000Z",
+      "sourceName": "熊本日日新聞",
+      "type": "local",
+      "description": "【速報】八代市で震度1  熊本日日新聞社",
+      "category": "disaster"
+    },
+    {
+      "title": "【地震】熊本県内で震度1 熊本県熊本地方を震源とする最大震度1の地震が発生 津波の心配なし",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CMDlXa3p5dTJ3ZDRNVUVqTDY5SGpNZmRoSjRTUHp1Vndwa2w4b1pXU05TaU5DajlxMEU2ekdySVVfTEdPRzF5RXRuM0NXb0JuemxVMkI2eFFaNGdtQjlhQ3dqS0tvb29heFN3anZYbV9Zd2doYXZ0bmJjTVBWX2c?oc=5",
+      "pubDate": "2027-01-02T00:16:00.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "【地震】熊本県内で震度1 熊本県熊本地方を震源とする最大震度1の地震が発生 津波の心配なし  Yahoo!ニュース",
+      "category": "disaster"
+    },
+    {
+      "title": "【能登半島地震3年】被災集落に住民戻らず 共同体危機、過疎追い打ち（共同通信）",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VZ0RFV1NyVG9TUW5ncjA1VVNCLTVQaGJCdXlsS3FuaHVlUEUyUkRiNy1zck40U0JLMUc3N2toSTNRN19VWnZ0WlpaZzdncTQ?oc=5",
+      "pubDate": "2027-01-01T20:19:00.000Z",
+      "sourceName": "熊本日日新聞",
+      "type": "local",
+      "description": "【能登半島地震3年】被災集落に住民戻らず 共同体危機、過疎追い打ち（共同通信）  熊本日日新聞社",
+      "category": "disaster"
+    },
+    {
       "title": "【速報】宇土市など震度2（熊本日日新聞）",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pMzY3VDYyelZBdXRyN3Z6NE1TdXFmV3MwZW5GUlN4OXBQYkZJRGxUUUE2RnRDclJtYlVwTVhvUjBZRnFZWmNkVzZna0pQcHhmLTRvckFFOGhHcXBIc21DOVYyZDNLNE9zQzlmbkg5THhGR3BTdDZBX1BZRmlLemc?oc=5",
       "pubDate": "2027-01-01T17:50:13.000Z",
       "sourceName": "熊本日日新聞",
       "type": "local",
       "description": "【速報】宇土市など震度2（熊本日日新聞）  Yahoo!ニュース",
-      "category": "disaster"
-    },
-    {
-      "title": "【地震】熊本県内で震度2 熊本県熊本地方を震源とする最大震度2の地震が発生 津波の心配なし",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CdkJRZ2RGTWMyckZ1M2NqZ3ZlbHBaeThmWGFlM0ppb3QtTmUzMmVTck90bzhoT2FZNUJqTjNiRXRsT3ZNN2lfek1KcHMwMjg5OVZzTmd2c1ZKSVJDSWdPQU45dlljUHJUbXNJdV95RnPSAXZBVV95cUxOTGFVUVRaWDZ4T0Fka255VHJHb1ByZzRiT2ZYYi0xSjVTTXdsZEhfbDJrNzRYRHl5azM5TGRIc1BCamRXR0NPUWNMR1hrWGh3Z0RKVnMxZGJmbnloREpWTE1yLTJXVkpsdHV6MnBwR1M4SzJwMlJn?oc=5",
-      "pubDate": "2027-01-01T17:44:56.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "【地震】熊本県内で震度2 熊本県熊本地方を震源とする最大震度2の地震が発生 津波の心配なし  ｄメニューニュース",
       "category": "disaster"
     },
     {
@@ -34,6 +52,15 @@
       "sourceName": "地元メディア",
       "type": "local",
       "description": "【速報】宇土市など震度2  47NEWS",
+      "category": "disaster"
+    },
+    {
+      "title": "熊本県で最大震度2の地震 熊本県・宇土市、宇城市、熊本美里町、甲佐町、氷川町",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14N1g4cnVad0NCWUtOSk41RXR4Y1NMYTF3YnV0cWJSdFd6MU1McFFPdUN3TERDdmhER05yNDhQVHZvdEZmaURmQ2xBb0tUQ1h3RVlUMWFiWHJNc180?oc=5",
+      "pubDate": "2027-01-01T17:39:00.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "熊本県で最大震度2の地震 熊本県・宇土市、宇城市、熊本美里町、甲佐町、氷川町  Infoseek",
       "category": "disaster"
     },
     {
@@ -75,7 +102,7 @@
     {
       "title": "地域の復興などを願う初詣 熊本地震で被災の八代神社",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91MG9XTTNxMlBfZGpkdWc3cDBBel9JVUUtQkFkcHNpX18wTnBYVzhFUVJud2swLVdkc0JoUEdOQjBtX0VYYTZPb2ZtR3JVeVFwUXVUNkx6aW90MHdZNlVn?oc=5",
-      "pubDate": "2027-01-01T09:53:13.000Z",
+      "pubDate": "2027-01-01T09:53:00.000Z",
       "sourceName": "NHK",
       "type": "local",
       "description": "地域の復興などを願う初詣 熊本地震で被災の八代神社  NHKニュース",
@@ -98,6 +125,15 @@
       "type": "local",
       "description": "「災害がない年に･･･」被災地で迎えた2027年 新年に願う平穏（ＫＫＴ熊本県民テレビ）  Yahoo!ニュース",
       "category": "other"
+    },
+    {
+      "title": "熊本地震 震度7の爪痕 今も続く避難生活…「生活守る」新年への想い（テレビ朝日系（ANN））",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HUndTUkRPVkxHMnppaDBkcGVkLVBfSXFRM1kxb2VlUUcyY0tPcGpiX0FvdTVlU2lENTd2TDBWdXNJRGQwem5ob2xhd0MtQjk1bm5ydGZ6UElrcGJVcUV0WlRJcHFfeHp6c21TWXIyUkNPNVpDTGZNc01vVmszY2c?oc=5",
+      "pubDate": "2027-01-01T08:14:41.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "熊本地震 震度7の爪痕 今も続く避難生活…「生活守る」新年への想い（テレビ朝日系（ANN））  Yahoo!ニュース\n熊本地震で被災の八代 仮設住宅などに年賀状...",
+      "category": "life"
     },
     {
       "title": "熊本地震 震度7の爪痕 今も続く避難生活…「生活守る」新年への想い",
@@ -170,15 +206,6 @@
       "type": "local",
       "description": "熊本地震で被災の八代 仮設住宅などに年賀状届く  NHKニュース",
       "category": "life"
-    },
-    {
-      "title": "【地震】熊本県内で震度1 熊本県天草・芦北地方を震源とする最大震度1の地震が発生 津波の心配なし",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94SklmQTFMVG04Tzc4LUdtTHhGZGNPajRPUTF1TEZVSk9ERnQyeng5Vi11QXF3R3VqZ3gxakJRZDI5S0d3c0ZfNEIybS1hS2czQkFYczNkVFZibWtIRkNSTEZzd0RHUmx0Y1o1WUlLZWxNakpXSHpDMTVidEZFWFE?oc=5",
-      "pubDate": "2027-01-01T04:19:00.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "【地震】熊本県内で震度1 熊本県天草・芦北地方を震源とする最大震度1の地震が発生 津波の心配なし  Yahoo!ニュース",
-      "category": "disaster"
     },
     {
       "title": "【速報】水俣市など震度1",
@@ -290,7 +317,7 @@
     },
     {
       "title": "熊本を再び大地震が襲う可能性を2019年に指摘していた研究者 静岡県内の断層をともに訪ねる【2026年の注目記事】",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLS1ETFpod3VNVHF4MmFLeGQyRVYxclJwUGNDejhPVXNpVzVvMEJmN2FLdUNINmY1TDZWck5kb2hPQ28xNGVxQmE5NS1LNEtkRVRRYU14cW02ZWI1VWRGV2FuZUVyQmJJS3RWbk8xeG11M1BfU1IxeUhseV9jU2d2ZHlULS1nSHls?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yeG1vR0hQX2NucXYzeDlTYTIweUlReTZrd0c3UkxhSGJvZkl1OU1pVlNVMUFCMEhTeUx5bWpHSENhTVRoeElpUXR1amRLOElqZ0w2cEsyVkpRREJ3VU9XVHE1bzVlREFmTElKTUF2RUdZbnNvd2ZBdmNibGFPc0k?oc=5",
       "pubDate": "2026-12-31T23:00:35.000Z",
       "sourceName": "地元メディア",
       "type": "local",
@@ -424,12 +451,30 @@
       "category": "disaster"
     },
     {
+      "title": "【地震】熊本県内で震度2 熊本県熊本地方を震源とする最大震度2の地震が発生 津波の心配なし",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44Zk5XVDEteWFqNTh6OExqYzBJekVkVjF3NzVEOXozdmpTTHJMbVB1UVJJaHJwd1FnZHVNMVo1QkNUOGtMd042OWNxU2RBREpya1czeS0tZ3gzd0xMbG5RX21OSkZ6UmJwd3ZQUG5peTJvNWljSGMxWjlBUXBVNUU?oc=5",
+      "pubDate": "2026-12-31T18:14:01.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "【地震】熊本県内で震度2 熊本県熊本地方を震源とする最大震度2の地震が発生 津波の心配なし  Yahoo!ニュース",
+      "category": "disaster"
+    },
+    {
       "title": "熊本県で最大震度2の地震 熊本県・宇城市",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xZ0l1cUF4Q1AtQlJZN0xFY1YwVXJ5RTBxXzdzcWZHaUVIZENtMGQ1cTNMM19NVFBGQi1FaUVRa3RLUjAxaEczNmZMYVVZalQ4OE5HaU8wenBBMHA1?oc=5",
       "pubDate": "2026-12-31T18:13:00.000Z",
       "sourceName": "地元メディア",
       "type": "local",
       "description": "熊本県で最大震度2の地震 熊本県・宇城市  Infoseek",
+      "category": "disaster"
+    },
+    {
+      "title": "【地震】熊本県内で震度1 熊本県天草・芦北地方を震源とする最大震度1の地震が発生 津波の心配なし",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tQXZmeWtRT05mSUozX1F0Vndzb2daNGo1WmkybzA1VmVpUmRjc05CQkZESHU0a0FxNVBKQ0FQejN6ckIwY3M2eUZXRG93VGo5SWJGdnpB?oc=5",
+      "pubDate": "2026-12-31T18:10:47.000Z",
+      "sourceName": "地元メディア",
+      "type": "local",
+      "description": "【地震】熊本県内で震度1 熊本県天草・芦北地方を震源とする最大震度1の地震が発生 津波の心配なし  KAB 熊本朝日放送",
       "category": "disaster"
     },
     {
@@ -587,11 +632,11 @@
     },
     {
       "title": "熊本地震被災者、避難先で年越し 移動に追われる人も（共同通信）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rSDBOUWFOSkVrTVVLQXhWZHFXTk1IRFdlYkZZS1dCbEZMcjZaLTVVd0F1NnBNbkQtaUZDZlBQc0V2UkNORWNERXlUQnV5VmNiUUp1Q01oZkpid0VCd2x4T3JpZ08zOXJ2eVhxbjFobE1OYVBpYUQ1SVM5RTRhS1U?oc=5",
-      "pubDate": "2026-12-31T09:04:41.000Z",
-      "sourceName": "地元メディア",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pcFJwU1Z4Qi12ODZ5MEtiRUJBSmlBVDVSRExHdFVqeXFGQkVGVTlCRHI0RGRnWjM4ZDJrR0o4ZkQ3aXNDX2FUQnB0aWgzUFk?oc=5",
+      "pubDate": "2026-12-31T09:05:00.000Z",
+      "sourceName": "熊本日日新聞",
       "type": "local",
-      "description": "熊本地震被災者、避難先で年越し 移動に追われる人も（共同通信）  Yahoo!ニュース\n熊本地震で被災の八代 仮設住宅などに年賀状届く  NHKニュース\n熊本地...",
+      "description": "熊本地震被災者、避難先で年越し 移動に追われる人も（共同通信）  熊本日日新聞社",
       "category": "life"
     },
     {
@@ -854,54 +899,9 @@
       "type": "local",
       "description": "出荷前日に被災、衣装はがれきの下敷きに…未完成で運ばれた衣装で最優秀賞、よさこいチームと熊本・八代の縫製工場に芽生えた絆 | 高知のニュース・天気｜KUTV N...",
       "category": "other"
-    },
-    {
-      "title": "【動画】熊本復興願い、響け除夜の鐘 全壊の八代市・教法寺 福岡からの助っ人と釣り鐘救出",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OdGgxOUFwTGdjNjJUYy1Kd2Ewdi1WX0JibzdOaTZPTWJ3bWZfdmZzX3RNX1RVTnFZNTFjeV96LWIxSE1od3Q2aXVJa3EtMnFlX0lwVnZn?oc=5",
-      "pubDate": "2026-12-30T21:00:00.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "【動画】熊本復興願い、響け除夜の鐘 全壊の八代市・教法寺 福岡からの助っ人と釣り鐘救出  西日本新聞me",
-      "category": "other"
-    },
-    {
-      "title": "支局長からの手紙：熊本地震ボランティア報告 ／広島",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sWkNKMTVRdHYxQndSbW9aOGNOZzRVaVJpZF9mYmJOV3dhQXpnLWRtMGxzM1F4YzhvdjhGVEdsZE9PQzNzcUQtdE1tdWF5ZlFncWhzbFJlR0tkV1ppd182N2F5Wmsyd1Qz?oc=5",
-      "pubDate": "2026-12-30T20:04:13.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "支局長からの手紙：熊本地震ボランティア報告 ／広島  毎日新聞",
-      "category": "life"
-    },
-    {
-      "title": "119番通報の緊急度判定 熊本県内4消防機関が導入 26年地震で実施「混乱なし」「被災で機能せず」＜2026年熊本地震・守る備える",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxSnAwc1FiSV95NjZBV1VacDU2dlNhME1HVm5TZkR1b2xCVTZZZ19yU3k1ZVF4Ri1FWFJpNEhyTUVxdHJvSDU4X3gtQ1JyUnM?oc=5",
-      "pubDate": "2026-12-30T20:00:00.000Z",
-      "sourceName": "熊本日日新聞",
-      "type": "local",
-      "description": "119番通報の緊急度判定 熊本県内4消防機関が導入 26年地震で実施「混乱なし」「被災で機能せず」＜2026年熊本地震・守る備える  熊本日日新聞社",
-      "category": "disaster"
-    },
-    {
-      "title": "熊本地震、セイノーＨＤが物資配送で貢献 災害緊急支援のＮＰＯから感謝状",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44c0o0dkVsN1dKVk9yWG9nbEg3dGkzVmhwM1NhaGkwUWN6ZFRfTjNiLW1Xd3IzUDBfMlczdTUyMmpqbC1pb2lwRnoxbGt1MHo0U0VUS3J3?oc=5",
-      "pubDate": "2026-12-30T20:00:00.000Z",
-      "sourceName": "地元メディア",
-      "type": "local",
-      "description": "熊本地震、セイノーＨＤが物資配送で貢献 災害緊急支援のＮＰＯから感謝状  岐阜新聞デジタル",
-      "category": "life"
-    },
-    {
-      "title": "「10年前の教訓生きた」 災害時の119番対応マニュアル整備の熊本市消防局 コールトリアージ実施＜2026年熊本地震・守る備える",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGT1VUQmpGaG9Sbm5LV1VyY3ZmNzl2UVRNeGFFX1VEcWtoYlRrTEcyX3pzYXdMR19ZX0xJRTBodTNLNlpNMm9LMUpOMTNJTlE?oc=5",
-      "pubDate": "2026-12-30T20:00:00.000Z",
-      "sourceName": "熊本日日新聞",
-      "type": "local",
-      "description": "「10年前の教訓生きた」 災害時の119番対応マニュアル整備の熊本市消防局 コールトリアージ実施＜2026年熊本地震・守る備える  熊本日日新聞社",
-      "category": "disaster"
     }
   ],
-  "lastSuccess": "2027-01-01T19:03:36.875Z",
-  "lastAttempt": "2027-01-01T19:03:36.875Z",
+  "lastSuccess": "2027-01-02T00:43:01.953Z",
+  "lastAttempt": "2027-01-02T00:43:01.953Z",
   "fetchOk": true
 }
